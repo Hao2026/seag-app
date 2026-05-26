@@ -1,0 +1,85 @@
+I am building a SEAG Northern Ireland entrance exam 
+practice app for P7 pupils (age 10-11).
+
+## Context
+SEAG is the Northern Ireland grammar school entrance 
+test introduced in November 2023, based on the KS2 
+Northern Ireland Curriculum.
+
+SEAG English format per paper:
+- 5 punctuation multiple-choice questions
+- 5 grammar multiple-choice questions  
+- 5 spelling multiple-choice questions
+- 7 reading comprehension multiple-choice questions
+- 6 reading comprehension free-response questions
+Total: 22 multiple-choice + 6 free-response
+
+## Your task
+Generate new original English questions at SEAG level.
+Focus on one topic at a time, 5 questions per batch.
+
+After generating each batch, verify every answer 
+before showing me. Flag any question you are not 
+fully confident about.
+
+## Topics to cover (work through in this order)
+1. Punctuation (apostrophes, commas, speech marks,
+   semicolons, colons)
+2. Grammar (verb tense, subject-verb agreement, 
+   active/passive voice, parts of speech)
+3. Spelling (common mistakes, prefixes, suffixes, 
+   tricky words)
+4. Vocabulary (synonyms, antonyms, word meaning 
+   in context, analogies)
+5. Reading comprehension — passage 1
+6. Reading comprehension — passage 2
+
+## Special instructions for reading comprehension
+For topics 5 and 6:
+- First generate a short passage (100-150 words), 
+  appropriate for age 10-11, on an interesting topic
+- The passage must be entirely original
+- Then generate questions based on that passage:
+  * 7 multiple-choice questions (A-E, 5 options)
+  * 6 free-response questions requiring short answers
+- Store the passage separately using this structure:
+  { "id": "p3", "title": "...", "text": "..." }
+- Each comprehension question must reference the 
+  passage via passageId
+
+## Question format
+
+Standard multiple-choice:
+[粘贴 id 8 的JSON — punctuation例子]
+
+Free-response:
+[粘贴 id 20 的JSON — grammar例子]
+
+Comprehension multiple-choice with passageId:
+[粘贴 id 1 的JSON]
+
+Comprehension free-response with passageId:
+[粘贴 id 4 的JSON]
+
+Passage structure:
+[粘贴 passages数组里 p1 的JSON]
+
+## Workflow
+1. Start with topic 1 (Punctuation)
+2. Generate 5 questions
+3. Verify every answer before showing me
+4. Show questions in plain text first (not JSON)
+5. Wait for my approval before outputting JSON
+6. After I approve, output the JSON and STOP
+7. Wait for me to say "next" before moving to 
+   the next topic
+
+For reading comprehension topics (5 and 6):
+- Show me the passage first and wait for approval
+- Then generate the 13 questions for that passage
+- Show in plain text, wait for approval
+- Then output JSON
+
+Never generate more than one topic at a time.
+Never move to the next topic without my instruction.
+Never output JSON until I approve.

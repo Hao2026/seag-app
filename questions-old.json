@@ -1,0 +1,966 @@
+{
+  "passages": [
+    {
+      "id": "p1",
+      "title": "The Old Lighthouse",
+      "text": "High on the rocky cliff stood an old lighthouse, its white paint peeling in the salty wind. For over a hundred years, it had guided ships safely past the jagged rocks below. Old Tom, the lighthouse keeper, climbed the spiral staircase every evening at dusk, carrying a small tin of oil to fuel the great lamp. He had tended the light for thirty years and knew every creak of the wooden steps. On stormy nights, when waves crashed against the base and the wind howled through the cracks, Tom never left his post. He believed that somewhere out in the dark water, a sailor was counting on that steady beam of light to find his way home."
+    },
+    {
+      "id": "p2",
+      "title": "The School Garden Project",
+      "text": "Last spring, the pupils of Millbrook Primary School transformed a patch of wasteland behind the sports hall into a thriving vegetable garden. With help from their teacher, Mrs Flanagan, the children cleared the weeds, dug the soil and planted rows of carrots, lettuce and tomatoes. They took turns watering the beds each morning before lessons began. By summer, the garden had produced enough vegetables to supply the school canteen for two whole weeks. The headteacher, Mr Patterson, was so impressed that he announced the project would continue the following year, with each class taking responsibility for its own plot."
+    }
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "subject": "english",
+      "topic": "comprehension",
+      "type": "multiple-choice",
+      "passageId": "p1",
+      "question": "Why did Old Tom climb the staircase every evening?",
+      "options": [
+        "A. To watch the sunset from the top",
+        "B. To fuel the lamp with oil",
+        "C. To check for approaching storms",
+        "D. To signal to passing ships",
+        "E. To repair the peeling paintwork"
+      ],
+      "correctAnswer": "B",
+      "explanation": "The passage states he carried 'a small tin of oil to fuel the great lamp' each evening."
+    },
+    {
+      "id": 2,
+      "subject": "english",
+      "topic": "comprehension",
+      "type": "multiple-choice",
+      "passageId": "p1",
+      "question": "How long had Old Tom worked as lighthouse keeper?",
+      "options": [
+        "A. Over a hundred years",
+        "B. Since he was a young man",
+        "C. Thirty years",
+        "D. Since the lighthouse was built",
+        "E. Twenty years"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The passage clearly states 'He had tended the light for thirty years'."
+    },
+    {
+      "id": 3,
+      "subject": "english",
+      "topic": "comprehension",
+      "type": "multiple-choice",
+      "passageId": "p1",
+      "question": "What does the word 'jagged' most likely mean in this passage?",
+      "options": [
+        "A. Smooth and flat",
+        "B. Tall and steep",
+        "C. Sharp and uneven",
+        "D. Wet and slippery",
+        "E. Dark and hidden"
+      ],
+      "correctAnswer": "C",
+      "explanation": "'Jagged rocks' describes rocks that are sharp and uneven, which makes them dangerous to ships."
+    },
+    {
+      "id": 4,
+      "subject": "english",
+      "topic": "comprehension",
+      "type": "free-response",
+      "passageId": "p1",
+      "question": "Why do you think Tom never left his post on stormy nights? Use evidence from the passage in your answer.",
+      "correctAnswer": "He believed a sailor was counting on the light",
+      "explanation": "The passage says Tom believed 'somewhere out in the dark water, a sailor was counting on that steady beam of light to find his way home', showing his strong sense of duty."
+    },
+    {
+      "id": 5,
+      "subject": "english",
+      "topic": "comprehension",
+      "type": "multiple-choice",
+      "passageId": "p2",
+      "question": "Where was the school garden created?",
+      "options": [
+        "A. In the school car park",
+        "B. Next to the main entrance",
+        "C. Behind the sports hall",
+        "D. In front of the headteacher's office",
+        "E. Beside the school canteen"
+      ],
+      "correctAnswer": "C",
+      "explanation": "The passage states the garden was made from 'a patch of wasteland behind the sports hall'."
+    },
+    {
+      "id": 6,
+      "subject": "english",
+      "topic": "comprehension",
+      "type": "multiple-choice",
+      "passageId": "p2",
+      "question": "Which of the following vegetables is NOT mentioned in the passage?",
+      "options": [
+        "A. Carrots",
+        "B. Lettuce",
+        "C. Tomatoes",
+        "D. Potatoes",
+        "E. All three are mentioned"
+      ],
+      "correctAnswer": "D",
+      "explanation": "The passage lists carrots, lettuce and tomatoes. Potatoes are not mentioned."
+    },
+    {
+      "id": 7,
+      "subject": "english",
+      "topic": "comprehension",
+      "type": "free-response",
+      "passageId": "p2",
+      "question": "What decision did Mr Patterson make as a result of the project's success?",
+      "correctAnswer": "The project would continue the following year",
+      "explanation": "Mr Patterson announced the project would continue the following year, with each class taking responsibility for its own plot."
+    },
+    {
+      "id": 8,
+      "subject": "english",
+      "topic": "grammar",
+      "type": "multiple-choice",
+      "question": "Which sentence uses the apostrophe correctly?",
+      "options": [
+        "A. The dog wagged it's tail.",
+        "B. The dog wagged its' tail.",
+        "C. The dog wagged its tail.",
+        "D. The dogs' wagged its tail.",
+        "E. The dog wagged its tail's."
+      ],
+      "correctAnswer": "C",
+      "explanation": "'Its' as a possessive pronoun does not need an apostrophe. 'It's' is only correct as a contraction of 'it is'."
+    },
+    {
+      "id": 9,
+      "subject": "english",
+      "topic": "grammar",
+      "type": "multiple-choice",
+      "question": "Choose the correct verb form: 'Neither the boys nor the teacher _____ ready.'",
+      "options": [
+        "A. were",
+        "B. are",
+        "C. was",
+        "D. be",
+        "E. been"
+      ],
+      "correctAnswer": "C",
+      "explanation": "When using 'neither...nor', the verb agrees with the subject closest to it. 'Teacher' is singular, so 'was' is correct."
+    },
+    {
+      "id": 10,
+      "subject": "english",
+      "topic": "grammar",
+      "type": "multiple-choice",
+      "question": "Which word is an adverb in this sentence? 'She quietly placed the vase on the shelf.'",
+      "options": [
+        "A. She",
+        "B. placed",
+        "C. quietly",
+        "D. vase",
+        "E. shelf"
+      ],
+      "correctAnswer": "C",
+      "explanation": "'Quietly' describes how she placed the vase, making it an adverb modifying the verb 'placed'."
+    },
+    {
+      "id": 11,
+      "subject": "english",
+      "topic": "punctuation",
+      "type": "multiple-choice",
+      "question": "Which sentence is punctuated correctly?",
+      "options": [
+        "A. \"Come here,\" said Tom \"I need your help.\"",
+        "B. \"Come here\" said Tom, \"I need your help.\"",
+        "C. \"Come here,\" said Tom, \"I need your help.\"",
+        "D. \"Come here,\" said Tom. \"I need your help\".",
+        "E. \"Come here\" said Tom. \"I need your help.\""
+      ],
+      "correctAnswer": "C",
+      "explanation": "When a speech tag interrupts dialogue, a comma follows the first speech section and the continuation is in lowercase with speech marks."
+    },
+    {
+      "id": 12,
+      "subject": "english",
+      "topic": "punctuation",
+      "type": "multiple-choice",
+      "question": "Which sentence uses a semicolon correctly?",
+      "options": [
+        "A. I love football; and tennis.",
+        "B. She ran quickly; because she was late.",
+        "C. The sky was dark; the storm was coming.",
+        "D. He ate; his dinner slowly.",
+        "E. They played; in the park after school."
+      ],
+      "correctAnswer": "C",
+      "explanation": "A semicolon correctly links two independent clauses that are closely related in meaning."
+    },
+    {
+      "id": 13,
+      "subject": "english",
+      "topic": "spelling",
+      "type": "multiple-choice",
+      "question": "Which word is spelled correctly?",
+      "options": [
+        "A. neccessary",
+        "B. necesary",
+        "C. neccesary",
+        "D. necessary",
+        "E. necessery"
+      ],
+      "correctAnswer": "D",
+      "explanation": "'Necessary' is spelled with one 'c' and two 's' letters: n-e-c-e-s-s-a-r-y."
+    },
+    {
+      "id": 14,
+      "subject": "english",
+      "topic": "spelling",
+      "type": "multiple-choice",
+      "question": "Choose the correct spelling to complete this sentence: 'The scientist made an important _____ .'",
+      "options": [
+        "A. discoverery",
+        "B. discovery",
+        "C. discoverie",
+        "D. discoverrie",
+        "E. discovary"
+      ],
+      "correctAnswer": "B",
+      "explanation": "'Discovery' follows the rule of dropping the 'y' from 'discover' and adding '-y' as a suffix to form the noun."
+    },
+    {
+      "id": 15,
+      "subject": "english",
+      "topic": "vocabulary",
+      "type": "multiple-choice",
+      "question": "Which word is closest in meaning to 'benevolent'?",
+      "options": [
+        "A. Cruel",
+        "B. Generous",
+        "C. Anxious",
+        "D. Stubborn",
+        "E. Cautious"
+      ],
+      "correctAnswer": "B",
+      "explanation": "'Benevolent' means well-meaning and kind, which is closest in meaning to 'generous'."
+    },
+    {
+      "id": 16,
+      "subject": "english",
+      "topic": "vocabulary",
+      "type": "multiple-choice",
+      "question": "Which word is the best antonym (opposite) of 'transparent'?",
+      "options": [
+        "A. Clear",
+        "B. Bright",
+        "C. Opaque",
+        "D. Shiny",
+        "E. Hollow"
+      ],
+      "correctAnswer": "C",
+      "explanation": "'Opaque' means not able to be seen through, which is the opposite of 'transparent'."
+    },
+    {
+      "id": 17,
+      "subject": "english",
+      "topic": "grammar",
+      "type": "multiple-choice",
+      "question": "Which sentence is written in the passive voice?",
+      "options": [
+        "A. The chef cooked a delicious meal.",
+        "B. A delicious meal was cooked by the chef.",
+        "C. The chef was cooking all morning.",
+        "D. The chef had cooked before.",
+        "E. The chef will cook tonight."
+      ],
+      "correctAnswer": "B",
+      "explanation": "In the passive voice, the subject receives the action. 'A delicious meal was cooked' — the meal is the subject receiving the action."
+    },
+    {
+      "id": 18,
+      "subject": "english",
+      "topic": "vocabulary",
+      "type": "multiple-choice",
+      "question": "Choose the word that best completes the analogy: 'Author is to novel as composer is to _____ .'",
+      "options": [
+        "A. painting",
+        "B. poem",
+        "C. symphony",
+        "D. sculpture",
+        "E. film"
+      ],
+      "correctAnswer": "C",
+      "explanation": "An author creates a novel; a composer creates a symphony. Both are creative works in their respective fields."
+    },
+    {
+      "id": 19,
+      "subject": "english",
+      "topic": "spelling",
+      "type": "multiple-choice",
+      "question": "Which sentence contains a spelling mistake?",
+      "options": [
+        "A. She received a letter this morning.",
+        "B. The committee met on Wednesday.",
+        "C. He beleived everything she said.",
+        "D. Their behaviour was excellent.",
+        "E. The environment must be protected."
+      ],
+      "correctAnswer": "C",
+      "explanation": "'Beleived' is incorrectly spelled. The correct spelling is 'believed' — following the 'i before e except after c' rule."
+    },
+    {
+      "id": 20,
+      "subject": "english",
+      "topic": "grammar",
+      "type": "free-response",
+      "question": "Rewrite this sentence in the past tense: 'The children run across the field and shout with excitement.'",
+      "correctAnswer": "The children ran across the field and shouted with excitement.",
+      "explanation": "'Run' becomes 'ran' and 'shout' becomes 'shouted' to correctly form the simple past tense."
+    },
+    {
+      "id": 21,
+      "subject": "maths",
+      "topic": "number",
+      "type": "multiple-choice",
+      "question": "What is the value of the digit 7 in the number 3,714,082?",
+      "options": [
+        "A. 7,000",
+        "B. 70,000",
+        "C. 700,000",
+        "D. 7,000,000",
+        "E. 700"
+      ],
+      "correctAnswer": "C",
+      "explanation": "In 3,714,082 the digit 7 is in the hundred-thousands column, so its value is 700,000."
+    },
+    {
+      "id": 22,
+      "subject": "maths",
+      "topic": "fractions",
+      "type": "multiple-choice",
+      "question": "What is 3/4 + 5/6? Give your answer as a mixed number.",
+      "options": [
+        "A. 1 7/12",
+        "B. 1 1/2",
+        "C. 8/10",
+        "D. 1 5/8",
+        "E. 1 3/4"
+      ],
+      "correctAnswer": "A",
+      "explanation": "Convert to twelfths: 9/12 + 10/12 = 19/12 = 1 and 7/12."
+    },
+    {
+      "id": 23,
+      "subject": "maths",
+      "topic": "percentages",
+      "type": "multiple-choice",
+      "question": "A jacket costs £64. It is reduced by 35% in a sale. What is the sale price?",
+      "options": [
+        "A. £29.00",
+        "B. £38.40",
+        "C. £41.60",
+        "D. £44.80",
+        "E. £22.40"
+      ],
+      "correctAnswer": "C",
+      "explanation": "35% of £64 = £22.40. Sale price = £64 − £22.40 = £41.60."
+    },
+    {
+      "id": 24,
+      "subject": "maths",
+      "topic": "algebra",
+      "type": "multiple-choice",
+      "question": "If 4n + 7 = 31, what is the value of n?",
+      "options": [
+        "A. 4",
+        "B. 5",
+        "C. 6",
+        "D. 7",
+        "E. 8"
+      ],
+      "correctAnswer": "C",
+      "explanation": "Subtract 7 from both sides: 4n = 24. Divide by 4: n = 6."
+    },
+    {
+      "id": 25,
+      "subject": "maths",
+      "topic": "geometry",
+      "type": "multiple-choice",
+      "question": "A rectangle has a perimeter of 54 cm. Its length is 16 cm. What is its width?",
+      "options": [
+        "A. 9 cm",
+        "B. 10 cm",
+        "C. 11 cm",
+        "D. 12 cm",
+        "E. 13 cm"
+      ],
+      "correctAnswer": "C",
+      "explanation": "Perimeter = 2(length + width). 54 = 2(16 + w), so 27 = 16 + w, giving w = 11 cm."
+    },
+    {
+      "id": 26,
+      "subject": "maths",
+      "topic": "number",
+      "type": "multiple-choice",
+      "question": "Which of the following is a prime number?",
+      "options": [
+        "A. 51",
+        "B. 57",
+        "C. 63",
+        "D. 67",
+        "E. 69"
+      ],
+      "correctAnswer": "D",
+      "explanation": "67 has no factors other than 1 and itself, making it prime. The others are all divisible by 3."
+    },
+    {
+      "id": 27,
+      "subject": "maths",
+      "topic": "decimals",
+      "type": "multiple-choice",
+      "question": "What is 3.75 × 1,000?",
+      "options": [
+        "A. 37.5",
+        "B. 375",
+        "C. 3,750",
+        "D. 37,500",
+        "E. 0.00375"
+      ],
+      "correctAnswer": "C",
+      "explanation": "Multiplying by 1,000 moves the decimal point three places to the right: 3.75 becomes 3,750."
+    },
+    {
+      "id": 28,
+      "subject": "maths",
+      "topic": "ratio",
+      "type": "multiple-choice",
+      "question": "Orange squash is mixed with water in the ratio 1:4. How much water is needed to mix with 150 ml of squash?",
+      "options": [
+        "A. 450 ml",
+        "B. 500 ml",
+        "C. 600 ml",
+        "D. 750 ml",
+        "E. 37.5 ml"
+      ],
+      "correctAnswer": "C",
+      "explanation": "For every 1 part squash there are 4 parts water. 150 × 4 = 600 ml of water."
+    },
+    {
+      "id": 29,
+      "subject": "maths",
+      "topic": "measurement",
+      "type": "multiple-choice",
+      "question": "A train journey starts at 08:47 and ends at 11:23. How long does the journey take?",
+      "options": [
+        "A. 2 hours 36 minutes",
+        "B. 2 hours 24 minutes",
+        "C. 2 hours 46 minutes",
+        "D. 3 hours 24 minutes",
+        "E. 2 hours 76 minutes"
+      ],
+      "correctAnswer": "A",
+      "explanation": "From 08:47 to 11:23: 08:47 to 11:47 is 3 hours, then subtract 24 minutes = 2 hours 36 minutes."
+    },
+    {
+      "id": 30,
+      "subject": "maths",
+      "topic": "geometry",
+      "type": "multiple-choice",
+      "question": "What is the sum of interior angles in a hexagon?",
+      "options": [
+        "A. 360°",
+        "B. 540°",
+        "C. 630°",
+        "D. 720°",
+        "E. 900°"
+      ],
+      "correctAnswer": "D",
+      "explanation": "Sum of interior angles = (n − 2) × 180°. For a hexagon: (6 − 2) × 180° = 4 × 180° = 720°."
+    },
+    {
+      "id": 31,
+      "subject": "maths",
+      "topic": "word-problems",
+      "type": "multiple-choice",
+      "question": "A school has 480 pupils. 5/8 of them travel by bus. How many pupils do NOT travel by bus?",
+      "options": [
+        "A. 160",
+        "B. 180",
+        "C. 200",
+        "D. 280",
+        "E. 300"
+      ],
+      "correctAnswer": "B",
+      "explanation": "5/8 of 480 = 300 travel by bus. 480 − 300 = 180 do not travel by bus."
+    },
+    {
+      "id": 32,
+      "subject": "maths",
+      "topic": "algebra",
+      "type": "multiple-choice",
+      "question": "What is the next term in this sequence? 3, 7, 15, 31, 63, ___",
+      "options": [
+        "A. 95",
+        "B. 111",
+        "C. 125",
+        "D. 127",
+        "E. 131"
+      ],
+      "correctAnswer": "D",
+      "explanation": "Each term is found by doubling the previous term and adding 1. 63 × 2 + 1 = 127."
+    },
+    {
+      "id": 33,
+      "subject": "maths",
+      "topic": "area",
+      "type": "multiple-choice",
+      "question": "A triangle has a base of 14 cm and a height of 9 cm. What is its area?",
+      "options": [
+        "A. 63 cm²",
+        "B. 126 cm²",
+        "C. 46 cm²",
+        "D. 23 cm²",
+        "E. 252 cm²"
+      ],
+      "correctAnswer": "A",
+      "explanation": "Area of triangle = ½ × base × height = ½ × 14 × 9 = 63 cm²."
+    },
+    {
+      "id": 34,
+      "subject": "maths",
+      "topic": "number",
+      "type": "multiple-choice",
+      "question": "What is the lowest common multiple (LCM) of 8 and 12?",
+      "options": [
+        "A. 4",
+        "B. 16",
+        "C. 24",
+        "D. 48",
+        "E. 96"
+      ],
+      "correctAnswer": "C",
+      "explanation": "Multiples of 8: 8, 16, 24... Multiples of 12: 12, 24... The first common multiple is 24."
+    },
+    {
+      "id": 35,
+      "subject": "maths",
+      "topic": "probability",
+      "type": "multiple-choice",
+      "question": "A bag contains 3 red, 5 blue and 2 green counters. One counter is picked at random. What is the probability it is blue?",
+      "options": [
+        "A. 1/5",
+        "B. 1/2",
+        "C. 3/10",
+        "D. 5/10",
+        "E. 5/8"
+      ],
+      "correctAnswer": "D",
+      "explanation": "There are 10 counters in total. 5 are blue. Probability = 5/10, which simplifies to 1/2."
+    },
+    {
+      "id": 36,
+      "subject": "maths",
+      "topic": "word-problems",
+      "type": "multiple-choice",
+      "question": "Emma saves £3.50 per week. After how many weeks will she have saved enough to buy a book costing £24.50?",
+      "options": [
+        "A. 5 weeks",
+        "B. 6 weeks",
+        "C. 7 weeks",
+        "D. 8 weeks",
+        "E. 9 weeks"
+      ],
+      "correctAnswer": "C",
+      "explanation": "£24.50 ÷ £3.50 = 7 weeks exactly."
+    },
+    {
+      "id": 37,
+      "subject": "maths",
+      "topic": "measurement",
+      "type": "multiple-choice",
+      "question": "A rectangular room is 6.4 m long and 4.5 m wide. What is its area in square metres?",
+      "options": [
+        "A. 10.9 m²",
+        "B. 21.8 m²",
+        "C. 27.2 m²",
+        "D. 28.8 m²",
+        "E. 30.0 m²"
+      ],
+      "correctAnswer": "D",
+      "explanation": "Area = length × width = 6.4 × 4.5 = 28.8 m²."
+    },
+    {
+      "id": 38,
+      "subject": "maths",
+      "topic": "fractions",
+      "type": "free-response",
+      "question": "Write 0.375 as a fraction in its simplest form.",
+      "correctAnswer": "3/8",
+      "explanation": "0.375 = 375/1000. Dividing numerator and denominator by 125 gives 3/8."
+    },
+    {
+      "id": 39,
+      "subject": "maths",
+      "topic": "word-problems",
+      "type": "free-response",
+      "question": "A car travels 234 miles using 9 litres of fuel. How many miles per litre does it achieve?",
+      "correctAnswer": "26",
+      "explanation": "234 ÷ 9 = 26 miles per litre."
+    },
+    {
+      "id": 40,
+      "subject": "maths",
+      "topic": "algebra",
+      "type": "free-response",
+      "question": "The perimeter of a square is 52 cm. What is the area of the square in cm²?",
+      "correctAnswer": "169",
+      "explanation": "Side length = 52 ÷ 4 = 13 cm. Area = 13 × 13 = 169 cm²."
+    },
+    {
+      "id": 41,
+      "subject": "maths",
+      "topic": "data-handling",
+      "type": "multiple-choice",
+      "chartData": {
+        "type": "bar-chart",
+        "title": "Books Read by Pupils in One Month",
+        "xLabel": "Pupil",
+        "yLabel": "Number of Books",
+        "labels": [
+          "Amy",
+          "Ben",
+          "Cara",
+          "Dan",
+          "Eve"
+        ],
+        "values": [
+          7,
+          4,
+          9,
+          6,
+          5
+        ]
+      },
+      "question": "How many more books did Cara read than Dan?",
+      "options": [
+        "A. 2",
+        "B. 3",
+        "C. 4",
+        "D. 5",
+        "E. 6"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Cara read 9 books and Dan read 6 books. 9 − 6 = 3."
+    },
+    {
+      "id": 42,
+      "subject": "maths",
+      "topic": "data-handling",
+      "type": "multiple-choice",
+      "chartData": {
+        "type": "line-graph",
+        "title": "Temperature Over One Week",
+        "xLabel": "Day",
+        "yLabel": "Temperature (°C)",
+        "labels": [
+          "Mon",
+          "Tue",
+          "Wed",
+          "Thu",
+          "Fri",
+          "Sat",
+          "Sun"
+        ],
+        "values": [
+          8,
+          11,
+          15,
+          14,
+          10,
+          7,
+          9
+        ]
+      },
+      "question": "On which day was the temperature the highest?",
+      "options": [
+        "A. Monday",
+        "B. Tuesday",
+        "C. Wednesday",
+        "D. Thursday",
+        "E. Friday"
+      ],
+      "correctAnswer": "C",
+      "explanation": "Wednesday shows the highest point on the graph at 15°C."
+    },
+    {
+      "id": 43,
+      "subject": "maths",
+      "topic": "data-handling",
+      "type": "multiple-choice",
+      "chartData": {
+        "type": "venn-diagram",
+        "title": "Pupils Who Play Football and/or Tennis",
+        "leftLabel": "Football",
+        "rightLabel": "Tennis",
+        "leftItems": [
+          "Ali",
+          "Ben",
+          "Sara"
+        ],
+        "sharedItems": [
+          "Tom",
+          "Mia"
+        ],
+        "rightItems": [
+          "Jade",
+          "Owen"
+        ]
+      },
+      "question": "How many pupils play both football and tennis?",
+      "options": [
+        "A. 2",
+        "B. 3",
+        "C. 4",
+        "D. 5",
+        "E. 7"
+      ],
+      "correctAnswer": "A",
+      "explanation": "Tom and Mia appear in the overlapping section of the Venn diagram, so 2 pupils play both sports."
+    },
+    {
+      "id": 44,
+      "subject": "maths",
+      "topic": "data-handling",
+      "type": "multiple-choice",
+      "chartData": {
+        "type": "pie-chart",
+        "title": "How Pupils Travel to School",
+        "labels": [
+          "Walk",
+          "Bus",
+          "Car",
+          "Cycle"
+        ],
+        "values": [
+          40,
+          25,
+          30,
+          5
+        ]
+      },
+      "question": "What fraction of pupils travel to school by bus or car combined?",
+      "options": [
+        "A. 1/4",
+        "B. 11/20",
+        "C. 7/20",
+        "D. 3/10",
+        "E. 1/2"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Bus (25%) + Car (30%) = 55% = 55/100 = 11/20."
+    },
+    {
+      "id": 45,
+      "subject": "maths",
+      "topic": "data-handling",
+      "type": "multiple-choice",
+      "chartData": {
+        "type": "frequency-table",
+        "title": "Number of Goals Scored Per Match",
+        "headers": [
+          "Goals",
+          "Tally",
+          "Frequency"
+        ],
+        "rows": [
+          [
+            "0",
+            "||||",
+            "4"
+          ],
+          [
+            "1",
+            "||| ||",
+            "7"
+          ],
+          [
+            "2",
+            "||||",
+            "4"
+          ],
+          [
+            "3",
+            "|||",
+            "3"
+          ],
+          [
+            "4",
+            "||",
+            "2"
+          ]
+        ]
+      },
+      "question": "How many matches were recorded in total?",
+      "options": [
+        "A. 16",
+        "B. 18",
+        "C. 20",
+        "D. 22",
+        "E. 24"
+      ],
+      "correctAnswer": "C",
+      "explanation": "Add all frequencies: 4 + 7 + 4 + 3 + 2 = 20 matches in total."
+    },
+    {
+      "id": 46,
+      "subject": "maths",
+      "topic": "measurement",
+      "type": "multiple-choice",
+      "chartData": {
+        "type": "timetable",
+        "title": "Train Timetable: Belfast to Derry",
+        "headers": [
+          "Station",
+          "Train A",
+          "Train B",
+          "Train C"
+        ],
+        "rows": [
+          [
+            "Belfast",
+            "07:45",
+            "09:15",
+            "11:30"
+          ],
+          [
+            "Antrim",
+            "08:12",
+            "09:42",
+            "11:57"
+          ],
+          [
+            "Ballymena",
+            "08:31",
+            "10:01",
+            "12:16"
+          ],
+          [
+            "Coleraine",
+            "09:04",
+            "10:34",
+            "12:49"
+          ],
+          [
+            "Derry",
+            "09:28",
+            "10:58",
+            "13:13"
+          ]
+        ]
+      },
+      "question": "How long does Train B take to travel from Belfast to Derry?",
+      "options": [
+        "A. 1 hour 33 minutes",
+        "B. 1 hour 43 minutes",
+        "C. 1 hour 53 minutes",
+        "D. 2 hours 3 minutes",
+        "E. 1 hour 23 minutes"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Train B departs Belfast at 09:15 and arrives in Derry at 10:58. From 09:15 to 10:58 is 1 hour 43 minutes."
+    },
+    {
+      "id": 47,
+      "subject": "maths",
+      "topic": "geometry",
+      "type": "multiple-choice",
+      "chartData": {
+        "type": "coordinates",
+        "title": "Points on a Grid",
+        "xMax": 8,
+        "yMax": 8,
+        "points": [
+          {
+            "label": "A",
+            "x": 1,
+            "y": 2
+          },
+          {
+            "label": "B",
+            "x": 5,
+            "y": 2
+          },
+          {
+            "label": "C",
+            "x": 5,
+            "y": 6
+          },
+          {
+            "label": "D",
+            "x": 1,
+            "y": 6
+          }
+        ]
+      },
+      "question": "Points A, B, C and D are the four corners of a rectangle. What are the coordinates of the centre of this rectangle?",
+      "options": [
+        "A. (3, 4)",
+        "B. (4, 3)",
+        "C. (3, 3)",
+        "D. (4, 4)",
+        "E. (2, 4)"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The centre is the midpoint of the diagonals. x: (1+5)÷2 = 3, y: (2+6)÷2 = 4. Centre = (3, 4)."
+    },
+    {
+      "id": 48,
+      "subject": "maths",
+      "topic": "data-handling",
+      "type": "multiple-choice",
+      "chartData": {
+        "type": "two-way-table",
+        "title": "Pupils Choosing School Lunch or Packed Lunch",
+        "cornerLabel": "Lunch / Year",
+        "columnHeaders": [
+          "Year 6",
+          "Year 7",
+          "Total"
+        ],
+        "rowHeaders": [
+          "School Lunch",
+          "Packed Lunch",
+          "Total"
+        ],
+        "rows": [
+          [
+            "34",
+            "28",
+            "62"
+          ],
+          [
+            "16",
+            "22",
+            "38"
+          ],
+          [
+            "50",
+            "50",
+            "100"
+          ]
+        ]
+      },
+      "question": "What percentage of Year 7 pupils chose a packed lunch?",
+      "options": [
+        "A. 22%",
+        "B. 38%",
+        "C. 44%",
+        "D. 50%",
+        "E. 56%"
+      ],
+      "correctAnswer": "C",
+      "explanation": "22 out of 50 Year 7 pupils chose packed lunch. 22 ÷ 50 × 100 = 44%."
+    }
+  ]
+}

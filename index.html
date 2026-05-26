@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SEAG Practice</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- PROFILE SELECT -->
+  <div id="screen-profile-select" class="screen">
+    <div class="card">
+      <h1 class="home-title">SEAG Practice</h1>
+      <p class="home-sub">Who's practising today?</p>
+      <div id="profile-list" class="profile-grid"></div>
+      <button class="btn-outline" id="btn-new-profile" onclick="showCreateProfile()">+ New Profile</button>
+    </div>
+  </div>
+
+  <!-- PROFILE CREATE -->
+  <div id="screen-profile-create" class="screen">
+    <div class="card">
+      <h1 class="home-title">SEAG Practice</h1>
+      <p class="home-sub">What's your name?</p>
+      <input class="fr-input" type="text" id="profile-name-input"
+             placeholder="Enter your name…" maxlength="20"
+             onkeydown="if(event.key==='Enter') createProfile()">
+      <button class="btn-primary" onclick="createProfile()">Start &#8594;</button>
+      <button class="btn-outline" id="btn-back-to-profiles"
+              onclick="showScreen('screen-profile-select')" style="display:none">&#8592; Back</button>
+    </div>
+  </div>
+
+  <!-- HOME -->
+  <div id="screen-home" class="screen">
+    <div class="card">
+      <div class="home-card-header">
+        <span class="profile-badge" id="profile-badge-home"></span>
+      </div>
+      <h1 class="home-title">SEAG Practice</h1>
+      <p class="home-sub">Choose a subject to begin practising.</p>
+      <div class="subject-grid">
+        <div class="subject-cell">
+          <button id="btn-english" class="btn-subject btn-english" onclick="startQuiz('english')" disabled>English</button>
+          <p class="subject-note">10 questions per session</p>
+        </div>
+        <div class="subject-cell">
+          <button id="btn-maths" class="btn-subject btn-maths" onclick="startQuiz('maths')" disabled>Maths</button>
+          <p class="subject-note">10 questions per session</p>
+        </div>
+      </div>
+      <div class="mode-divider"><span>or</span></div>
+      <button id="btn-exam" class="btn-exam" onclick="startExam()" disabled>Exam Mode &mdash; 56 Questions &middot; 60 Minutes</button>
+      <button class="btn-outline" onclick="showHistory()">My Progress</button>
+      <p class="loading-note" id="loading-note">Loading questions…</p>
+      <div class="dev-panel" id="dev-panel" style="display:none">
+        <p class="dev-label">Dev Mode</p>
+        <div class="dev-row">
+          <input class="dev-input" type="number" id="dev-q-input" placeholder="Question ID (e.g. 4)" min="1">
+          <button class="dev-go" onclick="jumpToQuestion()">Go</button>
+        </div>
+        <p class="dev-hint">Jumps directly to that question, then continues in order.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- QUIZ -->
+  <div id="screen-quiz" class="screen">
+    <div class="card">
+      <div class="quiz-top-row">
+        <button class="btn-home-quiz" onclick="quitQuiz()">&#8592; Home</button>
+        <span class="profile-badge" id="profile-badge-quiz"></span>
+      </div>
+      <div class="exam-bar" id="exam-bar" style="display:none">
+        <span class="exam-badge">Exam Mode</span>
+        <span class="exam-timer" id="exam-timer">60:00</span>
+      </div>
+      <div class="progress-wrap" id="progress-wrap">
+        <div class="progress-fill" id="progress-fill"></div>
+      </div>
+      <div id="exam-segs" style="display:none"></div>
+      <div class="question-meta">
+        <span class="q-counter" id="q-counter"></span>
+        <span class="topic-badge" id="topic-badge"></span>
+      </div>
+      <div id="passage-area"></div>
+      <div id="chart-area"></div>
+      <p class="question-text" id="question-text"></p>
+      <div id="answer-area"></div>
+      <div id="feedback-area"></div>
+      <div class="exam-nav" id="exam-nav" style="display:none">
+        <button class="btn-exam-nav" id="btn-prev" onclick="prevQuestion()">&#8592; Previous</button>
+        <button class="btn-exam-nav primary" id="btn-next-exam" onclick="examNext()">Next &#8594;</button>
+      </div>
+      <button class="btn-primary" id="btn-next" style="display:none" onclick="nextQuestion()">Next Question →</button>
+    </div>
+  </div>
+
+  <!-- RESULTS -->
+  <div id="screen-results" class="screen">
+    <div class="card">
+      <h2 class="results-heading">Quiz Complete!</h2>
+      <div class="score-block">
+        <div class="score-big"  id="score-big"></div>
+        <div class="score-desc">questions correct</div>
+        <div class="score-pct"  id="score-pct"></div>
+      </div>
+      <div class="result-msg" id="result-msg"></div>
+      <div id="topic-breakdown"></div>
+      <button class="btn-primary" onclick="tryAgain()">Try Again</button>
+      <button class="btn-outline" onclick="buildReviewScreen()">Review Answers</button>
+      <button class="btn-outline"  onclick="goHome()">Choose Subject</button>
+    </div>
+  </div>
+
+  <!-- Sticky bar — shown only when review screen is active -->
+  <div id="review-sticky-bar" style="display:none">
+    <button class="btn-home-quiz" onclick="showScreen('screen-results')">&#8592; Back to Results</button>
+  </div>
+
+  <!-- REVIEW -->
+  <div id="screen-review" class="screen">
+    <h2 class="review-heading">Review Answers</h2>
+    <div id="review-list"></div>
+  </div>
+
+  <!-- HISTORY -->
+  <div id="screen-history" class="screen">
+    <div class="card">
+      <button class="btn-home-quiz" onclick="showScreen('screen-home')">&#8592; Back</button>
+      <h2 class="history-heading">My Progress</h2>
+      <div id="history-list"></div>
+    </div>
+  </div>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

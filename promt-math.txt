@@ -1,0 +1,427 @@
+I am building a SEAG Northern Ireland entrance exam 
+practice app for P7 pupils (age 10-11).
+## Context
+SEAG is the Northern Ireland grammar school entrance 
+test introduced in November 2023. It is based on the 
+KS2 Northern Ireland Curriculum.
+SEAG Maths format per paper:
+- 22 multiple-choice questions (5 options, A–E)
+- 6 free-response questions (short written answer)
+## Your task
+Generate new original Maths questions at SEAG level.
+Focus on one topic at a time, 5 questions per batch.
+After generating each batch, verify every answer 
+step by step before showing me. Flag any question 
+you are not fully confident about.
+## Topics to cover (work through in this order)
+1. Fractions
+2. Decimals and percentages
+3. Place value and number
+4. Algebra and sequences
+5. Time and measurement
+6. Area, perimeter and volume
+7. Geometry and angles
+8. Coordinates
+9. Data handling — bar chart
+10. Data handling — line graph
+11. Data handling — pie chart
+12. Data handling — frequency table
+13. Data handling — timetable
+14. Data handling — two-way table
+15. Data handling — venn diagram
+16. Money and word problems
+17. Probability
+## Question format
+Multiple-choice example:
+
+{
+      "id": 21,
+      "subject": "maths",
+      "topic": "number",
+      "type": "multiple-choice",
+      "question": "What is the value of the digit 7 in the number 3,714,082?",
+      "options": [
+        "A. 7,000",
+        "B. 70,000",
+        "C. 700,000",
+        "D. 7,000,000",
+        "E. 700"
+      ],
+      "correctAnswer": "C",
+      "explanation": "In 3,714,082 the digit 7 is in the hundred-thousands column, so its value is 700,000."
+    },
+Multiple-choice with bar-chart
+
+{
+      "id": 41,
+      "subject": "maths",
+      "topic": "data-handling",
+      "type": "multiple-choice",
+      "chartData": {
+        "type": "bar-chart",
+        "title": "Books Read by Pupils in One Month",
+        "xLabel": "Pupil",
+        "yLabel": "Number of Books",
+        "labels": [
+          "Amy",
+          "Ben",
+          "Cara",
+          "Dan",
+          "Eve"
+        ],
+        "values": [
+          7,
+          4,
+          9,
+          6,
+          5
+        ]
+      },
+      "question": "How many more books did Cara read than Dan?",
+      "options": [
+        "A. 2",
+        "B. 3",
+        "C. 4",
+        "D. 5",
+        "E. 6"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Cara read 9 books and Dan read 6 books. 9 − 6 = 3."
+    },
+Multiple-choice with line-graph:
+
+{
+      "id": 42,
+      "subject": "maths",
+      "topic": "data-handling",
+      "type": "multiple-choice",
+      "chartData": {
+        "type": "line-graph",
+        "title": "Temperature Over One Week",
+        "xLabel": "Day",
+        "yLabel": "Temperature (°C)",
+        "labels": [
+          "Mon",
+          "Tue",
+          "Wed",
+          "Thu",
+          "Fri",
+          "Sat",
+          "Sun"
+        ],
+        "values": [
+          8,
+          11,
+          15,
+          14,
+          10,
+          7,
+          9
+        ]
+      },
+      "question": "On which day was the temperature the highest?",
+      "options": [
+        "A. Monday",
+        "B. Tuesday",
+        "C. Wednesday",
+        "D. Thursday",
+        "E. Friday"
+      ],
+      "correctAnswer": "C",
+      "explanation": "Wednesday shows the highest point on the graph at 15°C."
+    }
+Multiple-choice with venn-diagram: 
+
+{
+      "id": 43,
+      "subject": "maths",
+      "topic": "data-handling",
+      "type": "multiple-choice",
+      "chartData": {
+        "type": "venn-diagram",
+        "title": "Pupils Who Play Football and/or Tennis",
+        "leftLabel": "Football",
+        "rightLabel": "Tennis",
+        "leftItems": [
+          "Ali",
+          "Ben",
+          "Sara"
+        ],
+        "sharedItems": [
+          "Tom",
+          "Mia"
+        ],
+        "rightItems": [
+          "Jade",
+          "Owen"
+        ]
+      },
+      "question": "How many pupils play both football and tennis?",
+      "options": [
+        "A. 2",
+        "B. 3",
+        "C. 4",
+        "D. 5",
+        "E. 7"
+      ],
+      "correctAnswer": "A",
+      "explanation": "Tom and Mia appear in the overlapping section of the Venn diagram, so 2 pupils play both sports."
+    }
+Multiple-choice with pie-chart: 
+
+{
+      "id": 44,
+      "subject": "maths",
+      "topic": "data-handling",
+      "type": "multiple-choice",
+      "chartData": {
+        "type": "pie-chart",
+        "title": "How Pupils Travel to School",
+        "labels": [
+          "Walk",
+          "Bus",
+          "Car",
+          "Cycle"
+        ],
+        "values": [
+          40,
+          25,
+          30,
+          5
+        ]
+      },
+      "question": "What fraction of pupils travel to school by bus or car combined?",
+      "options": [
+        "A. 1/4",
+        "B. 11/20",
+        "C. 7/20",
+        "D. 3/10",
+        "E. 1/2"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Bus (25%) + Car (30%) = 55% = 55/100 = 11/20."
+    }
+Multiple-choice with frequency-table: 
+
+{
+      "id": 45,
+      "subject": "maths",
+      "topic": "data-handling",
+      "type": "multiple-choice",
+      "chartData": {
+        "type": "frequency-table",
+        "title": "Number of Goals Scored Per Match",
+        "headers": [
+          "Goals",
+          "Tally",
+          "Frequency"
+        ],
+        "rows": [
+          [
+            "0",
+            "||||",
+            "4"
+          ],
+          [
+            "1",
+            "||| ||",
+            "7"
+          ],
+          [
+            "2",
+            "||||",
+            "4"
+          ],
+          [
+            "3",
+            "|||",
+            "3"
+          ],
+          [
+            "4",
+            "||",
+            "2"
+          ]
+        ]
+      },
+      "question": "How many matches were recorded in total?",
+      "options": [
+        "A. 16",
+        "B. 18",
+        "C. 20",
+        "D. 22",
+        "E. 24"
+      ],
+      "correctAnswer": "C",
+      "explanation": "Add all frequencies: 4 + 7 + 4 + 3 + 2 = 20 matches in total."
+    }
+Multiple-choice with timetable:
+
+{
+      "id": 46,
+      "subject": "maths",
+      "topic": "measurement",
+      "type": "multiple-choice",
+      "chartData": {
+        "type": "timetable",
+        "title": "Train Timetable: Belfast to Derry",
+        "headers": [
+          "Station",
+          "Train A",
+          "Train B",
+          "Train C"
+        ],
+        "rows": [
+          [
+            "Belfast",
+            "07:45",
+            "09:15",
+            "11:30"
+          ],
+          [
+            "Antrim",
+            "08:12",
+            "09:42",
+            "11:57"
+          ],
+          [
+            "Ballymena",
+            "08:31",
+            "10:01",
+            "12:16"
+          ],
+          [
+            "Coleraine",
+            "09:04",
+            "10:34",
+            "12:49"
+          ],
+          [
+            "Derry",
+            "09:28",
+            "10:58",
+            "13:13"
+          ]
+        ]
+      },
+      "question": "How long does Train B take to travel from Belfast to Derry?",
+      "options": [
+        "A. 1 hour 33 minutes",
+        "B. 1 hour 43 minutes",
+        "C. 1 hour 53 minutes",
+        "D. 2 hours 3 minutes",
+        "E. 1 hour 23 minutes"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Train B departs Belfast at 09:15 and arrives in Derry at 10:58. From 09:15 to 10:58 is 1 hour 43 minutes."
+    }
+Multiple-choice with coordinates: 
+
+{
+      "id": 47,
+      "subject": "maths",
+      "topic": "geometry",
+      "type": "multiple-choice",
+      "chartData": {
+        "type": "coordinates",
+        "title": "Points on a Grid",
+        "xMax": 8,
+        "yMax": 8,
+        "points": [
+          {
+            "label": "A",
+            "x": 1,
+            "y": 2
+          },
+          {
+            "label": "B",
+            "x": 5,
+            "y": 2
+          },
+          {
+            "label": "C",
+            "x": 5,
+            "y": 6
+          },
+          {
+            "label": "D",
+            "x": 1,
+            "y": 6
+          }
+        ]
+      },
+      "question": "Points A, B, C and D are the four corners of a rectangle. What are the coordinates of the centre of this rectangle?",
+      "options": [
+        "A. (3, 4)",
+        "B. (4, 3)",
+        "C. (3, 3)",
+        "D. (4, 4)",
+        "E. (2, 4)"
+      ],
+      "correctAnswer": "A",
+      "explanation": "The centre is the midpoint of the diagonals. x: (1+5)÷2 = 3, y: (2+6)÷2 = 4. Centre = (3, 4)."
+    }
+Multiple-choice with two-way-table: 
+
+{
+      "id": 48,
+      "subject": "maths",
+      "topic": "data-handling",
+      "type": "multiple-choice",
+      "chartData": {
+        "type": "two-way-table",
+        "title": "Pupils Choosing School Lunch or Packed Lunch",
+        "cornerLabel": "Lunch / Year",
+        "columnHeaders": [
+          "Year 6",
+          "Year 7",
+          "Total"
+        ],
+        "rowHeaders": [
+          "School Lunch",
+          "Packed Lunch",
+          "Total"
+        ],
+        "rows": [
+          [
+            "34",
+            "28",
+            "62"
+          ],
+          [
+            "16",
+            "22",
+            "38"
+          ],
+          [
+            "50",
+            "50",
+            "100"
+          ]
+        ]
+      },
+      "question": "What percentage of Year 7 pupils chose a packed lunch?",
+      "options": [
+        "A. 22%",
+        "B. 38%",
+        "C. 44%",
+        "D. 50%",
+        "E. 56%"
+      ],
+      "correctAnswer": "C",
+      "explanation": "22 out of 50 Year 7 pupils chose packed lunch. 22 ÷ 50 × 100 = 44%."
+    }
+## Workflow
+1. Start with topic 1 (Fractions)
+2. Generate 5 questions — mix of multiple-choice 
+   and free-response where appropriate
+3. Verify every answer step by step internally
+4. Show me the questions in plain text first 
+   (not JSON yet)
+5. Wait for my approval before outputting JSON
+6. After I approve, output the JSON and STOP
+7. Wait for me to say "next" before moving to 
+   topic 2
+Never generate more than 5 questions at a time.
+Never move to the next topic without my instruction.
+Never output JSON until I approve the questions.

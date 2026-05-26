@@ -1,0 +1,2348 @@
+{
+  "passages": [
+    {
+      "id": "p1",
+      "title": "The Old Lighthouse",
+      "text": "High on the rocky cliff stood an old lighthouse, its white paint peeling in the salty wind. For over a hundred years, it had guided ships safely past the jagged rocks below. Old Tom, the lighthouse keeper, climbed the spiral staircase every evening at dusk, carrying a small tin of oil to fuel the great lamp. He had tended the light for thirty years and knew every creak of the wooden steps. On stormy nights, when waves crashed against the base and the wind howled through the cracks, Tom never left his post. He believed that somewhere out in the dark water, a sailor was counting on that steady beam of light to find his way home."
+    },
+    {
+    "id": "p2",
+    "title": "The Deep Sea Diver",
+    "text": "Twelve-year-old Rosa pressed her face against the porthole as the research submarine descended into darkness. The deeper they sank, the more the sunlit world above faded to black. Suddenly, her father pointed at the viewing window. A creature drifted past — a jellyfish the size of a dinner plate, its translucent body glowing an eerie blue-green in the pitch darkness. Rosa gasped. She had studied deep-sea creatures in school, but nothing had prepared her for seeing one in the wild. 'They produce their own light,' her father explained quietly. 'It's called bioluminescence.' Below them, the ocean floor came into view — a strange, silent landscape of pale rocks and waving sea plants. Small blind fish darted between the rocks, and clusters of tube worms swayed in the current. Rosa reached for her notebook. She had a lot to write down."
+  },
+  {
+    "id": "p3",
+    "title": "The Last Post Office",
+    "text": "Every morning at half past eight, Edith unlocked the heavy wooden door of Thornwick's only post office. She had done this for thirty-one years, and in all that time, the little shop had barely changed. Glass jars of boiled sweets still lined the counter. The same faded posters advertised stamps from decades ago. But lately, fewer and fewer people came through the door. The village council had announced that the post office would close at the end of the month. Edith had read the letter three times, then folded it carefully and placed it in her apron pocket. She said nothing to the small queue of customers that morning, but her hands shook slightly as she counted out their change. That afternoon, nine-year-old Finn arrived with a handwritten petition signed by sixty-three villagers. He placed it on the counter without a word and looked up at Edith hopefully. She smiled for the first time all day."
+  }
+  ],
+  "questions": [
+    {
+    "id": 1,
+    "subject": "maths",
+    "topic": "fractions",
+    "type": "multiple-choice",
+    "question": "Which of the following fractions is equivalent to 3/4?",
+    "options": [
+      "A. 6/10",
+      "B. 9/16",
+      "C. 12/16",
+      "D. 15/25",
+      "E. 8/14"
+    ],
+    "correctAnswer": "C",
+    "explanation": "12/16 simplifies to 3/4 by dividing both numerator and denominator by 4. None of the other options simplify to 3/4."
+  },
+  {
+    "id": 2,
+    "subject": "maths",
+    "topic": "fractions",
+    "type": "multiple-choice",
+    "question": "What is 2/3 + 3/4?",
+    "options": [
+      "A. 5/7",
+      "B. 1 5/12",
+      "C. 1 1/2",
+      "D. 5/12",
+      "E. 1 7/12"
+    ],
+    "correctAnswer": "B",
+    "explanation": "The common denominator of 3 and 4 is 12. 2/3 = 8/12 and 3/4 = 9/12. 8/12 + 9/12 = 17/12 = 1 5/12."
+  },
+  {
+    "id": 3,
+    "subject": "maths",
+    "topic": "fractions",
+    "type": "multiple-choice",
+    "question": "A pizza is cut into 8 equal slices. Erin eats 3 slices and her brother eats 2 slices. What fraction of the pizza is left?",
+    "options": [
+      "A. 5/8",
+      "B. 1/2",
+      "C. 3/8",
+      "D. 1/4",
+      "E. 5/16"
+    ],
+    "correctAnswer": "C",
+    "explanation": "Erin and her brother eat 3 + 2 = 5 slices in total. 8 − 5 = 3 slices remain. 3 out of 8 slices is 3/8."
+  },
+  {
+    "id": 4,
+    "subject": "maths",
+    "topic": "fractions",
+    "type": "multiple-choice",
+    "question": "Which of these fractions is the smallest?",
+    "options": [
+      "A. 3/5",
+      "B. 5/8",
+      "C. 7/10",
+      "D. 2/3",
+      "E. 4/7"
+    ],
+    "correctAnswer": "E",
+    "explanation": "Converting to a common denominator of 280: 3/5 = 168/280, 5/8 = 175/280, 7/10 = 196/280, 2/3 ≈ 187/280, 4/7 = 160/280. 4/7 is the smallest."
+  },
+  {
+    "id": 5,
+    "subject": "maths",
+    "topic": "fractions",
+    "type": "free-response",
+    "question": "A bag of flour weighs 2 kg. A baker uses 3/8 of the bag. How many grams of flour does the baker use?",
+    "correctAnswer": "750 g",
+    "explanation": "2 kg = 2000 g. 3/8 of 2000 g = (2000 ÷ 8) × 3 = 250 × 3 = 750 g."
+  },
+  {
+    "id": 6,
+    "subject": "maths",
+    "topic": "decimals-and-percentages",
+    "type": "multiple-choice",
+    "question": "What is 35% of 240?",
+    "options": [
+      "A. 82",
+      "B. 84",
+      "C. 86",
+      "D. 88",
+      "E. 90"
+    ],
+    "correctAnswer": "B",
+    "explanation": "10% of 240 = 24. 30% = 72. 5% = 12. 35% = 72 + 12 = 84."
+  },
+  {
+    "id": 7,
+    "subject": "maths",
+    "topic": "decimals-and-percentages",
+    "type": "multiple-choice",
+    "question": "Which of the following is the largest number?",
+    "options": [
+      "A. 0.375",
+      "B. 0.4",
+      "C. 3/8",
+      "D. 38%",
+      "E. 0.37"
+    ],
+    "correctAnswer": "B",
+    "explanation": "Converting all to decimals: 0.375, 0.400, 3/8 = 0.375, 38% = 0.380, 0.370. The largest is 0.4."
+  },
+  {
+    "id": 8,
+    "subject": "maths",
+    "topic": "decimals-and-percentages",
+    "type": "multiple-choice",
+    "question": "A jacket costs £60. It is reduced by 15% in a sale. What is the sale price?",
+    "options": [
+      "A. £45.00",
+      "B. £48.00",
+      "C. £50.00",
+      "D. £51.00",
+      "E. £54.00"
+    ],
+    "correctAnswer": "D",
+    "explanation": "15% of £60 = 10% (£6) + 5% (£3) = £9 discount. £60 − £9 = £51.00."
+  },
+  {
+    "id": 9,
+    "subject": "maths",
+    "topic": "decimals-and-percentages",
+    "type": "multiple-choice",
+    "question": "What is 4.07 × 100?",
+    "options": [
+      "A. 4.70",
+      "B. 40.7",
+      "C. 407",
+      "D. 4070",
+      "E. 470"
+    ],
+    "correctAnswer": "C",
+    "explanation": "Multiplying by 100 moves the decimal point two places to the right. 4.07 × 100 = 407."
+  },
+  {
+    "id": 10,
+    "subject": "maths",
+    "topic": "decimals-and-percentages",
+    "type": "free-response",
+    "question": "In a class of 32 pupils, 24 brought a packed lunch. What percentage of the class brought a packed lunch?",
+    "correctAnswer": "75%",
+    "explanation": "24 ÷ 32 = 3/4 = 0.75 = 75%."
+  },
+  {
+    "id": 11,
+    "subject": "maths",
+    "topic": "place-value-and-number",
+    "type": "multiple-choice",
+    "question": "What is the value of the digit 6 in the number 2,648,031?",
+    "options": [
+      "A. 6,000",
+      "B. 60,000",
+      "C. 600,000",
+      "D. 6,000,000",
+      "E. 600"
+    ],
+    "correctAnswer": "C",
+    "explanation": "In 2,648,031 the digit 6 is in the hundred-thousands column, so its value is 600,000."
+  },
+  {
+    "id": 12,
+    "subject": "maths",
+    "topic": "place-value-and-number",
+    "type": "multiple-choice",
+    "question": "Which of the following numbers is closest to 8,000?",
+    "options": [
+      "A. 7,749",
+      "B. 7,895",
+      "C. 8,112",
+      "D. 8,049",
+      "E. 7,501"
+    ],
+    "correctAnswer": "D",
+    "explanation": "Differences from 8,000: A = 251, B = 105, C = 112, D = 49, E = 499. 8,049 is closest at only 49 away."
+  },
+  {
+    "id": 13,
+    "subject": "maths",
+    "topic": "place-value-and-number",
+    "type": "multiple-choice",
+    "question": "What is 304,071 rounded to the nearest thousand?",
+    "options": [
+      "A. 300,000",
+      "B. 303,000",
+      "C. 304,000",
+      "D. 305,000",
+      "E. 310,000"
+    ],
+    "correctAnswer": "C",
+    "explanation": "The hundreds digit is 0, which is less than 5, so we round down. 304,071 rounded to the nearest thousand is 304,000."
+  },
+  {
+    "id": 14,
+    "subject": "maths",
+    "topic": "place-value-and-number",
+    "type": "multiple-choice",
+    "question": "Which of these lists of numbers is in order from smallest to largest?",
+    "options": [
+      "A. 0.6,  0.06,  0.62,  0.626",
+      "B. 0.06,  0.6,  0.62,  0.626",
+      "C. 0.06,  0.62,  0.6,  0.626",
+      "D. 0.626,  0.62,  0.6,  0.06",
+      "E. 0.6,  0.62,  0.06,  0.626"
+    ],
+    "correctAnswer": "B",
+    "explanation": "Comparing decimal place by place: 0.06 < 0.6 < 0.62 < 0.626. Only option B is correctly ordered smallest to largest."
+  },
+  {
+    "id": 15,
+    "subject": "maths",
+    "topic": "place-value-and-number",
+    "type": "free-response",
+    "question": "Write the number four million, fifty-two thousand and nine in digits.",
+    "correctAnswer": "4,052,009",
+    "explanation": "Four million = 4,000,000. Fifty-two thousand = 52,000. Nine = 9. Combined: 4,052,009."
+  },
+  {
+    "id": 16,
+    "subject": "maths",
+    "topic": "algebra-and-sequences",
+    "type": "multiple-choice",
+    "question": "What is the next term in the sequence: 3, 7, 11, 15, 19, ___?",
+    "options": [
+      "A. 21",
+      "B. 22",
+      "C. 23",
+      "D. 24",
+      "E. 25"
+    ],
+    "correctAnswer": "C",
+    "explanation": "The sequence increases by 4 each time. 19 + 4 = 23."
+  },
+  {
+    "id": 17,
+    "subject": "maths",
+    "topic": "algebra-and-sequences",
+    "type": "multiple-choice",
+    "question": "If y = 3x − 5, what is the value of y when x = 7?",
+    "options": [
+      "A. 11",
+      "B. 14",
+      "C. 16",
+      "D. 21",
+      "E. 26"
+    ],
+    "correctAnswer": "C",
+    "explanation": "Substitute x = 7: y = 3 × 7 − 5 = 21 − 5 = 16."
+  },
+  {
+    "id": 18,
+    "subject": "maths",
+    "topic": "algebra-and-sequences",
+    "type": "multiple-choice",
+    "question": "Which value of n makes this equation true?   4n + 7 = 31",
+    "options": [
+      "A. 4",
+      "B. 5",
+      "C. 6",
+      "D. 7",
+      "E. 8"
+    ],
+    "correctAnswer": "C",
+    "explanation": "4n = 31 − 7 = 24. n = 24 ÷ 4 = 6."
+  },
+  {
+    "id": 19,
+    "subject": "maths",
+    "topic": "algebra-and-sequences",
+    "type": "multiple-choice",
+    "question": "The rule for a sequence is: multiply the previous term by 2 then subtract 1. The first term is 3. What is the 4th term?",
+    "options": [
+      "A. 13",
+      "B. 15",
+      "C. 17",
+      "D. 19",
+      "E. 21"
+    ],
+    "correctAnswer": "C",
+    "explanation": "Term 1 = 3. Term 2 = (3 × 2) − 1 = 5. Term 3 = (5 × 2) − 1 = 9. Term 4 = (9 × 2) − 1 = 17."
+  },
+  {
+    "id": 20,
+    "subject": "maths",
+    "topic": "algebra-and-sequences",
+    "type": "free-response",
+    "question": "A number machine adds 6 then multiplies by 3. If the input is 4, what is the output?",
+    "correctAnswer": "30",
+    "explanation": "Step 1: 4 + 6 = 10. Step 2: 10 × 3 = 30."
+  },
+  {
+    "id": 21,
+    "subject": "maths",
+    "topic": "time-and-measurement",
+    "type": "multiple-choice",
+    "chartData": {
+      "type": "timetable",
+      "title": "Bus Timetable: Newry to Belfast",
+      "headers": ["Stop", "Bus 1", "Bus 2", "Bus 3"],
+      "rows": [
+        ["Newry", "07:20", "09:05", "11:40"],
+        ["Banbridge", "07:52", "09:37", "12:12"],
+        ["Dromore", "08:09", "09:54", "12:29"],
+        ["Lisburn", "08:34", "10:19", "12:54"],
+        ["Belfast", "08:55", "10:40", "13:15"]
+      ]
+    },
+    "question": "How long does Bus 2 take to travel from Newry to Belfast?",
+    "options": [
+      "A. 1 hour 25 minutes",
+      "B. 1 hour 30 minutes",
+      "C. 1 hour 35 minutes",
+      "D. 1 hour 40 minutes",
+      "E. 1 hour 45 minutes"
+    ],
+    "correctAnswer": "C",
+    "explanation": "Bus 2 departs Newry at 09:05 and arrives in Belfast at 10:40. From 09:05 to 10:05 is 1 hour, then 10:05 to 10:40 is a further 35 minutes. Total journey time = 1 hour 35 minutes."
+  },
+  {
+    "id": 22,
+    "subject": "maths",
+    "topic": "time-and-measurement",
+    "type": "multiple-choice",
+    "question": "A film starts at 14:45 and lasts 1 hour 55 minutes. At what time does it end?",
+    "options": [
+      "A. 16:30",
+      "B. 16:35",
+      "C. 16:40",
+      "D. 16:45",
+      "E. 17:00"
+    ],
+    "correctAnswer": "C",
+    "explanation": "14:45 + 1 hour = 15:45. 15:45 + 55 minutes = 15:45 + 15 minutes (to 16:00) + 40 minutes = 16:40."
+  },
+  {
+    "id": 23,
+    "subject": "maths",
+    "topic": "time-and-measurement",
+    "type": "multiple-choice",
+    "question": "A rectangle has a length of 1.2 m and a width of 85 cm. What is its perimeter in centimetres?",
+    "options": [
+      "A. 370 cm",
+      "B. 390 cm",
+      "C. 400 cm",
+      "D. 410 cm",
+      "E. 420 cm"
+    ],
+    "correctAnswer": "D",
+    "explanation": "Convert 1.2 m to 120 cm. Perimeter = 2 × (120 + 85) = 2 × 205 = 410 cm."
+  },
+  {
+    "id": 24,
+    "subject": "maths",
+    "topic": "time-and-measurement",
+    "type": "multiple-choice",
+    "question": "A jug holds 2.5 litres of juice. Chloe pours out four glasses each holding 350 ml. How much juice is left in the jug?",
+    "options": [
+      "A. 1,050 ml",
+      "B. 1,100 ml",
+      "C. 1,150 ml",
+      "D. 1,200 ml",
+      "E. 1,250 ml"
+    ],
+    "correctAnswer": "B",
+    "explanation": "2.5 litres = 2,500 ml. Four glasses = 4 × 350 = 1,400 ml used. 2,500 − 1,400 = 1,100 ml remaining."
+  },
+  {
+    "id": 25,
+    "subject": "maths",
+    "topic": "time-and-measurement",
+    "type": "free-response",
+    "question": "A delivery driver starts work at 08:15 and finishes at 14:05. How many minutes does he work in total?",
+    "correctAnswer": "350 minutes",
+    "explanation": "From 08:15 to 14:05: 08:15 to 14:15 = 6 hours = 360 minutes, then subtract 10 minutes = 350 minutes."
+  },
+  {
+    "id": 26,
+    "subject": "maths",
+    "topic": "area-perimeter-and-volume",
+    "type": "multiple-choice",
+    "question": "A rectangle has a length of 13 cm and a width of 7 cm. What is its area?",
+    "options": [
+      "A. 40 cm²",
+      "B. 81 cm²",
+      "C. 91 cm²",
+      "D. 96 cm²",
+      "E. 104 cm²"
+    ],
+    "correctAnswer": "C",
+    "explanation": "Area of a rectangle = length × width = 13 × 7 = 91 cm²."
+  },
+  {
+    "id": 27,
+    "subject": "maths",
+    "topic": "area-perimeter-and-volume",
+    "type": "multiple-choice",
+    "question": "A square has a perimeter of 52 cm. What is its area?",
+    "options": [
+      "A. 100 cm²",
+      "B. 144 cm²",
+      "C. 156 cm²",
+      "D. 169 cm²",
+      "E. 196 cm²"
+    ],
+    "correctAnswer": "D",
+    "explanation": "Perimeter of a square = 4 × side. Side = 52 ÷ 4 = 13 cm. Area = 13 × 13 = 169 cm²."
+  },
+  {
+    "id": 28,
+    "subject": "maths",
+    "topic": "area-perimeter-and-volume",
+    "type": "multiple-choice",
+    "question": "A rectangular box has a length of 8 cm, a width of 5 cm and a height of 4 cm. What is its volume?",
+    "options": [
+      "A. 120 cm³",
+      "B. 140 cm³",
+      "C. 160 cm³",
+      "D. 180 cm³",
+      "E. 200 cm³"
+    ],
+    "correctAnswer": "C",
+    "explanation": "Volume = length × width × height = 8 × 5 × 4 = 160 cm³."
+  },
+  {
+    "id": 29,
+    "subject": "maths",
+    "topic": "area-perimeter-and-volume",
+    "type": "multiple-choice",
+    "question": "A right-angled triangle has a base of 10 cm and a height of 6 cm. What is its area?",
+    "options": [
+      "A. 16 cm²",
+      "B. 30 cm²",
+      "C. 40 cm²",
+      "D. 60 cm²",
+      "E. 120 cm²"
+    ],
+    "correctAnswer": "B",
+    "explanation": "Area of a triangle = ½ × base × height = ½ × 10 × 6 = 30 cm²."
+  },
+  {
+    "id": 30,
+    "subject": "maths",
+    "topic": "area-perimeter-and-volume",
+    "type": "free-response",
+    "question": "A classroom floor measures 9 m by 6 m. Carpet tiles each cover 0.5 m². How many tiles are needed to cover the entire floor?",
+    "correctAnswer": "108 tiles",
+    "explanation": "Area of floor = 9 × 6 = 54 m². Number of tiles = 54 ÷ 0.5 = 108 tiles."
+  },
+  {
+    "id": 31,
+    "subject": "maths",
+    "topic": "geometry-and-angles",
+    "type": "multiple-choice",
+    "question": "A straight line is intersected by another line. One of the angles formed is 64°. What is the size of the opposite (vertically opposite) angle?",
+    "options": [
+      "A. 26°",
+      "B. 64°",
+      "C. 116°",
+      "D. 128°",
+      "E. 180°"
+    ],
+    "correctAnswer": "B",
+    "explanation": "Vertically opposite angles are equal. The opposite angle is also 64°."
+  },
+  {
+    "id": 32,
+    "subject": "maths",
+    "topic": "geometry-and-angles",
+    "type": "multiple-choice",
+    "question": "What is the sum of the interior angles of a pentagon?",
+    "options": [
+      "A. 360°",
+      "B. 450°",
+      "C. 520°",
+      "D. 540°",
+      "E. 720°"
+    ],
+    "correctAnswer": "D",
+    "explanation": "The sum of interior angles of a polygon = (n − 2) × 180°. For a pentagon: (5 − 2) × 180° = 3 × 180° = 540°."
+  },
+  {
+    "id": 33,
+    "subject": "maths",
+    "topic": "geometry-and-angles",
+    "type": "multiple-choice",
+    "question": "An isosceles triangle has one angle of 48°. This is the angle between the two equal sides. What is the size of each of the other two angles?",
+    "options": [
+      "A. 48°",
+      "B. 56°",
+      "C. 66°",
+      "D. 76°",
+      "E. 132°"
+    ],
+    "correctAnswer": "C",
+    "explanation": "Angles in a triangle sum to 180°. The two base angles are equal. 180° − 48° = 132°. 132° ÷ 2 = 66° each."
+  },
+  {
+    "id": 34,
+    "subject": "maths",
+    "topic": "geometry-and-angles",
+    "type": "multiple-choice",
+    "question": "Which of the following best describes a rhombus?",
+    "options": [
+      "A. A quadrilateral with four right angles and four equal sides",
+      "B. A quadrilateral with four equal sides but no right angles",
+      "C. A quadrilateral with two pairs of equal sides and four right angles",
+      "D. A quadrilateral with exactly one pair of parallel sides",
+      "E. A quadrilateral with two pairs of parallel sides and four right angles"
+    ],
+    "correctAnswer": "B",
+    "explanation": "A rhombus has four equal sides and opposite angles are equal, but its angles are not right angles (unless it is a square). It has two pairs of parallel sides."
+  },
+  {
+    "id": 35,
+    "subject": "maths",
+    "topic": "geometry-and-angles",
+    "type": "free-response",
+    "question": "A quadrilateral has angles of 115°, 95°, and 78°. What is the size of the fourth angle?",
+    "correctAnswer": "72°",
+    "explanation": "Angles in a quadrilateral sum to 360°. 115° + 95° + 78° = 288°. Fourth angle = 360° − 288° = 72°."
+  },
+  {
+    "id": 36,
+    "subject": "maths",
+    "topic": "coordinates",
+    "type": "multiple-choice",
+    "chartData": {
+      "type": "coordinates",
+      "title": "Points on a Grid",
+      "xMax": 10,
+      "yMax": 10,
+      "points": [
+        {"label": "A", "x": 2, "y": 3},
+        {"label": "B", "x": 8, "y": 3},
+        {"label": "C", "x": 8, "y": 7},
+        {"label": "D", "x": 2, "y": 7}
+      ]
+    },
+    "question": "Points A, B, C and D are the four corners of a rectangle. What is the perimeter of the rectangle?",
+    "options": [
+      "A. 16 units",
+      "B. 18 units",
+      "C. 20 units",
+      "D. 22 units",
+      "E. 24 units"
+    ],
+    "correctAnswer": "C",
+    "explanation": "Width = 8 − 2 = 6 units. Height = 7 − 3 = 4 units. Perimeter = 2 × (6 + 4) = 2 × 10 = 20 units."
+  },
+  {
+    "id": 37,
+    "subject": "maths",
+    "topic": "coordinates",
+    "type": "multiple-choice",
+    "chartData": {
+      "type": "coordinates",
+      "title": "Points on a Grid",
+      "xMax": 10,
+      "yMax": 10,
+      "points": [
+        {"label": "P", "x": 1, "y": 5},
+        {"label": "Q", "x": 7, "y": 5},
+        {"label": "R", "x": 7, "y": 1}
+      ]
+    },
+    "question": "Triangle PQR is right-angled at Q. What are the coordinates of the midpoint of PR?",
+    "options": [
+      "A. (3, 4)",
+      "B. (4, 3)",
+      "C. (4, 4)",
+      "D. (3, 3)",
+      "E. (5, 3)"
+    ],
+    "correctAnswer": "B",
+    "explanation": "Midpoint of PR = ((1 + 7) ÷ 2, (5 + 1) ÷ 2) = (8 ÷ 2, 6 ÷ 2) = (4, 3)."
+  },
+  {
+    "id": 38,
+    "subject": "maths",
+    "topic": "coordinates",
+    "type": "multiple-choice",
+    "chartData": {
+      "type": "coordinates",
+      "title": "Points on a Grid",
+      "xMax": 10,
+      "yMax": 10,
+      "points": [
+        {"label": "A", "x": 3, "y": 2},
+        {"label": "B", "x": 3, "y": 8},
+        {"label": "C", "x": 7, "y": 8}
+      ]
+    },
+    "question": "Three corners of a square are shown. What are the coordinates of the fourth corner D?",
+    "options": [
+      "A. (7, 2)",
+      "B. (7, 4)",
+      "C. (5, 2)",
+      "D. (3, 4)",
+      "E. (6, 2)"
+    ],
+    "correctAnswer": "A",
+    "explanation": "The side length is 8 − 2 = 6 units vertically (A to B) and 7 − 3 = 4 units horizontally (B to C). For a rectangle ABCD, D must be directly below C and level with A: x = 7, y = 2. So D = (7, 2)."
+  },
+  {
+    "id": 39,
+    "subject": "maths",
+    "topic": "coordinates",
+    "type": "multiple-choice",
+    "chartData": {
+      "type": "coordinates",
+      "title": "Points on a Grid",
+      "xMax": 10,
+      "yMax": 10,
+      "points": [
+        {"label": "A", "x": 2, "y": 1},
+        {"label": "B", "x": 6, "y": 9}
+      ]
+    },
+    "question": "What are the coordinates of the midpoint of line segment AB?",
+    "options": [
+      "A. (3, 4)",
+      "B. (4, 4)",
+      "C. (4, 5)",
+      "D. (5, 4)",
+      "E. (3, 5)"
+    ],
+    "correctAnswer": "C",
+    "explanation": "Midpoint = ((2 + 6) ÷ 2, (1 + 9) ÷ 2) = (8 ÷ 2, 10 ÷ 2) = (4, 5)."
+  },
+  {
+    "id": 40,
+    "subject": "maths",
+    "topic": "coordinates",
+    "type": "free-response",
+    "chartData": {
+      "type": "coordinates",
+      "title": "Points on a Grid",
+      "xMax": 10,
+      "yMax": 10,
+      "points": [
+        {"label": "A", "x": 1, "y": 4},
+        {"label": "B", "x": 5, "y": 4},
+        {"label": "C", "x": 5, "y": 8}
+      ]
+    },
+    "question": "Three corners of a square are at A (1, 4), B (5, 4) and C (5, 8). Write down the coordinates of the fourth corner D.",
+    "correctAnswer": "(1, 8)",
+    "explanation": "The side length is 4 units. A is at (1, 4) and B is at (5, 4) — a horizontal side. C is at (5, 8) — directly above B. D must be directly above A at the same height as C: D = (1, 8)."
+  },
+    {
+    "id": 41,
+    "subject": "maths",
+    "topic": "data-handling-bar-chart",
+    "type": "multiple-choice",
+    "chartData": {
+      "type": "bar-chart",
+      "title": "Number of Pupils Attending After-School Clubs",
+      "xLabel": "Club",
+      "yLabel": "Number of Pupils",
+      "labels": ["Football", "Art", "Drama", "Chess", "Coding"],
+      "values": [24, 15, 18, 9, 12]
+    },
+    "question": "How many more pupils attend Football than Chess?",
+    "options": [
+      "A. 12",
+      "B. 13",
+      "C. 14",
+      "D. 15",
+      "E. 16"
+    ],
+    "correctAnswer": "D",
+    "explanation": "Football has 24 pupils and Chess has 9 pupils. 24 − 9 = 15."
+  },
+  {
+    "id": 42,
+    "subject": "maths",
+    "topic": "data-handling-bar-chart",
+    "type": "multiple-choice",
+    "chartData": {
+      "type": "bar-chart",
+      "title": "Number of Pupils Attending After-School Clubs",
+      "xLabel": "Club",
+      "yLabel": "Number of Pupils",
+      "labels": ["Football", "Art", "Drama", "Chess", "Coding"],
+      "values": [24, 15, 18, 9, 12]
+    },
+    "question": "What is the total number of pupils attending all five clubs?",
+    "options": [
+      "A. 72",
+      "B. 74",
+      "C. 76",
+      "D. 78",
+      "E. 80"
+    ],
+    "correctAnswer": "D",
+    "explanation": "24 + 15 + 18 + 9 + 12 = 78 pupils in total."
+  },
+  {
+    "id": 43,
+    "subject": "maths",
+    "topic": "data-handling-bar-chart",
+    "type": "multiple-choice",
+    "chartData": {
+      "type": "bar-chart",
+      "title": "Number of Pupils Attending After-School Clubs",
+      "xLabel": "Club",
+      "yLabel": "Number of Pupils",
+      "labels": ["Football", "Art", "Drama", "Chess", "Coding"],
+      "values": [24, 15, 18, 9, 12]
+    },
+    "question": "What fraction of the total pupils attend Art club? Give your answer in its simplest form.",
+    "options": [
+      "A. 15/78",
+      "B. 3/78",
+      "C. 5/26",
+      "D. 1/5",
+      "E. 5/24"
+    ],
+    "correctAnswer": "C",
+    "explanation": "15 out of 78 pupils attend Art. 15/78 simplifies by dividing both by 3: 5/26."
+  },
+  {
+    "id": 44,
+    "subject": "maths",
+    "topic": "data-handling-bar-chart",
+    "type": "multiple-choice",
+    "chartData": {
+      "type": "bar-chart",
+      "title": "Cars Sold by a Garage Each Month",
+      "xLabel": "Month",
+      "yLabel": "Number of Cars Sold",
+      "labels": ["January", "February", "March", "April", "May"],
+      "values": [18, 10, 25, 20, 15]
+    },
+    "question": "In which month were exactly twice as many cars sold as in February?",
+    "options": [
+      "A. January",
+      "B. March",
+      "C. April",
+      "D. May",
+      "E. June"
+    ],
+    "correctAnswer": "C",
+    "explanation": "February = 10 cars. Twice 10 = 20. April sold 20 cars, which is exactly twice February's total."
+  },
+  {
+    "id": 45,
+    "subject": "maths",
+    "topic": "data-handling-bar-chart",
+    "type": "free-response",
+    "chartData": {
+      "type": "bar-chart",
+      "title": "Number of Pupils Attending After-School Clubs",
+      "xLabel": "Club",
+      "yLabel": "Number of Pupils",
+      "labels": ["Football", "Art", "Drama", "Chess", "Coding"],
+      "values": [24, 15, 18, 9, 12]
+    },
+    "question": "What percentage of pupils attend either Drama or Coding? Give your answer to the nearest whole number.",
+    "correctAnswer": "38%",
+    "explanation": "Drama + Coding = 18 + 12 = 30 pupils. Total = 78. 30 ÷ 78 × 100 = 38.46...% ≈ 38%."
+  },
+    {
+    "id": 46,
+    "subject": "maths",
+    "topic": "data-handling-line-graph",
+    "type": "multiple-choice",
+    "chartData": {
+      "type": "line-graph",
+      "title": "Number of Visitors to a Museum Each Month",
+      "xLabel": "Month",
+      "yLabel": "Number of Visitors",
+      "labels": ["Jan", "Feb", "Mar", "Apr", "May", "Jun"],
+      "values": [120, 95, 140, 175, 210, 190]
+    },
+    "question": "Between which two consecutive months did the number of visitors increase the most?",
+    "options": [
+      "A. January to February",
+      "B. February to March",
+      "C. March to April",
+      "D. April to May",
+      "E. May to June"
+    ],
+    "correctAnswer": "B",
+    "explanation": "Changes: Jan–Feb = −25, Feb–Mar = +45, Mar–Apr = +35, Apr–May = +35, May–Jun = −20. The largest increase is February to March: 140 − 95 = 45."
+  },
+  {
+    "id": 47,
+    "subject": "maths",
+    "topic": "data-handling-line-graph",
+    "type": "multiple-choice",
+    "chartData": {
+      "type": "line-graph",
+      "title": "Number of Visitors to a Museum Each Month",
+      "xLabel": "Month",
+      "yLabel": "Number of Visitors",
+      "labels": ["Jan", "Feb", "Mar", "Apr", "May", "Jun"],
+      "values": [120, 95, 140, 175, 210, 190]
+    },
+    "question": "What is the difference between the highest and lowest number of visitors over the six months?",
+    "options": [
+      "A. 95",
+      "B. 105",
+      "C. 115",
+      "D. 120",
+      "E. 125"
+    ],
+    "correctAnswer": "C",
+    "explanation": "Highest = 210 (May). Lowest = 95 (February). 210 − 95 = 115."
+  },
+  {
+    "id": 48,
+    "subject": "maths",
+    "topic": "data-handling-line-graph",
+    "type": "multiple-choice",
+    "chartData": {
+      "type": "line-graph",
+      "title": "Number of Visitors to a Museum Each Month",
+      "xLabel": "Month",
+      "yLabel": "Number of Visitors",
+      "labels": ["Jan", "Feb", "Mar", "Apr", "May", "Jun"],
+      "values": [120, 95, 140, 175, 210, 190]
+    },
+    "question": "What is the mean number of visitors per month over the six months?",
+    "options": [
+      "A. 145",
+      "B. 150",
+      "C. 155",
+      "D. 160",
+      "E. 165"
+    ],
+    "correctAnswer": "C",
+    "explanation": "Total = 120 + 95 + 140 + 175 + 210 + 190 = 930. Mean = 930 ÷ 6 = 155."
+  },
+  {
+    "id": 49,
+    "subject": "maths",
+    "topic": "data-handling-line-graph",
+    "type": "multiple-choice",
+    "chartData": {
+      "type": "line-graph",
+      "title": "A Plant's Height Measured Over Six Weeks",
+      "xLabel": "Week",
+      "yLabel": "Height (cm)",
+      "labels": ["Week 1", "Week 2", "Week 3", "Week 4", "Week 5", "Week 6"],
+      "values": [3, 7, 12, 18, 22, 25]
+    },
+    "question": "During which week did the plant grow the most compared to the previous week?",
+    "options": [
+      "A. Week 2",
+      "B. Week 3",
+      "C. Week 4",
+      "D. Week 5",
+      "E. Week 6"
+    ],
+    "correctAnswer": "C",
+    "explanation": "Growth each week: Week 2 = 4 cm, Week 3 = 5 cm, Week 4 = 6 cm, Week 5 = 4 cm, Week 6 = 3 cm. The greatest growth was in Week 4: 18 − 12 = 6 cm."
+  },
+  {
+    "id": 50,
+    "subject": "maths",
+    "topic": "data-handling-line-graph",
+    "type": "free-response",
+    "chartData": {
+      "type": "line-graph",
+      "title": "A Plant's Height Measured Over Six Weeks",
+      "xLabel": "Week",
+      "yLabel": "Height (cm)",
+      "labels": ["Week 1", "Week 2", "Week 3", "Week 4", "Week 5", "Week 6"],
+      "values": [3, 7, 12, 18, 22, 25]
+    },
+    "question": "By how many centimetres did the plant grow in total between Week 1 and Week 6?",
+    "correctAnswer": "22 cm",
+    "explanation": "Height at Week 6 = 25 cm. Height at Week 1 = 3 cm. Total growth = 25 − 3 = 22 cm."
+  },
+  {
+    "id": 51,
+    "subject": "maths",
+    "topic": "data-handling-pie-chart",
+    "type": "multiple-choice",
+    "chartData": {
+      "type": "pie-chart",
+      "title": "Favourite Sports of 200 Pupils",
+      "labels": ["Football", "Swimming", "Tennis", "Cycling", "Gymnastics"],
+      "values": [35, 25, 20, 10, 10]
+    },
+    "question": "How many pupils chose Football as their favourite sport?",
+    "options": [
+      "A. 35",
+      "B. 60",
+      "C. 70",
+      "D. 75",
+      "E. 80"
+    ],
+    "correctAnswer": "C",
+    "explanation": "Football = 35% of 200 pupils. 35% of 200 = (35 ÷ 100) × 200 = 70 pupils."
+  },
+  {
+    "id": 52,
+    "subject": "maths",
+    "topic": "data-handling-pie-chart",
+    "type": "multiple-choice",
+    "chartData": {
+      "type": "pie-chart",
+      "title": "Favourite Sports of 200 Pupils",
+      "labels": ["Football", "Swimming", "Tennis", "Cycling", "Gymnastics"],
+      "values": [35, 25, 20, 10, 10]
+    },
+    "question": "How many more pupils chose Swimming than Cycling?",
+    "options": [
+      "A. 15",
+      "B. 20",
+      "C. 25",
+      "D. 30",
+      "E. 35"
+    ],
+    "correctAnswer": "D",
+    "explanation": "Swimming = 25% of 200 = 50 pupils. Cycling = 10% of 200 = 20 pupils. 50 − 20 = 30 more pupils."
+  },
+  {
+    "id": 53,
+    "subject": "maths",
+    "topic": "data-handling-pie-chart",
+    "type": "multiple-choice",
+    "chartData": {
+      "type": "pie-chart",
+      "title": "Favourite Sports of 200 Pupils",
+      "labels": ["Football", "Swimming", "Tennis", "Cycling", "Gymnastics"],
+      "values": [35, 25, 20, 10, 10]
+    },
+    "question": "What fraction of pupils chose Tennis or Gymnastics combined? Give your answer in its simplest form.",
+    "options": [
+      "A. 3/10",
+      "B. 1/4",
+      "C. 1/3",
+      "D. 2/5",
+      "E. 7/20"
+    ],
+    "correctAnswer": "A",
+    "explanation": "Tennis = 20%, Gymnastics = 10%. Combined = 30% = 30/100 = 3/10."
+  },
+  {
+    "id": 54,
+    "subject": "maths",
+    "topic": "data-handling-pie-chart",
+    "type": "multiple-choice",
+    "chartData": {
+      "type": "pie-chart",
+      "title": "How 120 Pupils Spend Their Pocket Money",
+      "labels": ["Sweets", "Games", "Saving", "Books", "Other"],
+      "values": [25, 30, 20, 15, 10]
+    },
+    "question": "How many pupils spend their pocket money on Games or Saving combined?",
+    "options": [
+      "A. 50",
+      "B. 54",
+      "C. 58",
+      "D. 60",
+      "E. 62"
+    ],
+    "correctAnswer": "D",
+    "explanation": "Games = 30% of 120 = 36 pupils. Saving = 20% of 120 = 24 pupils. 36 + 24 = 60 pupils."
+  },
+  {
+    "id": 55,
+    "subject": "maths",
+    "topic": "data-handling-pie-chart",
+    "type": "free-response",
+    "chartData": {
+      "type": "pie-chart",
+      "title": "How 120 Pupils Spend Their Pocket Money",
+      "labels": ["Sweets", "Games", "Saving", "Books", "Other"],
+      "values": [25, 30, 20, 15, 10]
+    },
+    "question": "How many pupils spend their pocket money on Sweets?",
+    "correctAnswer": "30 pupils",
+    "explanation": "Sweets = 25% of 120 = (25 ÷ 100) × 120 = 0.25 × 120 = 30 pupils."
+  },
+  {
+    "id": 56,
+    "subject": "maths",
+    "topic": "data-handling-frequency-table",
+    "type": "multiple-choice",
+    "chartData": {
+      "type": "frequency-table",
+      "title": "Number of Books Read by Pupils in One Month",
+      "headers": ["Books Read", "Tally", "Frequency"],
+      "rows": [
+        ["0", "|||", "3"],
+        ["1", "||||| |", "6"],
+        ["2", "||||| ||||", "9"],
+        ["3", "|||||", "5"],
+        ["4", "|||", "3"],
+        ["5", "||", "2"]
+      ]
+    },
+    "question": "How many pupils took part in total?",
+    "options": [
+      "A. 24",
+      "B. 26",
+      "C. 28",
+      "D. 30",
+      "E. 32"
+    ],
+    "correctAnswer": "C",
+    "explanation": "Add all frequencies: 3 + 6 + 9 + 5 + 3 + 2 = 28 pupils in total."
+  },
+  {
+    "id": 57,
+    "subject": "maths",
+    "topic": "data-handling-frequency-table",
+    "type": "multiple-choice",
+    "chartData": {
+      "type": "frequency-table",
+      "title": "Number of Books Read by Pupils in One Month",
+      "headers": ["Books Read", "Tally", "Frequency"],
+      "rows": [
+        ["0", "|||", "3"],
+        ["1", "||||| |", "6"],
+        ["2", "||||| ||||", "9"],
+        ["3", "|||||", "5"],
+        ["4", "|||", "3"],
+        ["5", "||", "2"]
+      ]
+    },
+    "question": "What is the mode number of books read?",
+    "options": [
+      "A. 1",
+      "B. 2",
+      "C. 3",
+      "D. 4",
+      "E. 5"
+    ],
+    "correctAnswer": "B",
+    "explanation": "The mode is the value that appears most often. The highest frequency is 9, which corresponds to 2 books read."
+  },
+  {
+    "id": 58,
+    "subject": "maths",
+    "topic": "data-handling-frequency-table",
+    "type": "multiple-choice",
+    "chartData": {
+      "type": "frequency-table",
+      "title": "Number of Books Read by Pupils in One Month",
+      "headers": ["Books Read", "Tally", "Frequency"],
+      "rows": [
+        ["0", "|||", "3"],
+        ["1", "||||| |", "6"],
+        ["2", "||||| ||||", "9"],
+        ["3", "|||||", "5"],
+        ["4", "|||", "3"],
+        ["5", "||", "2"]
+      ]
+    },
+    "question": "What fraction of pupils read 3 or more books? Give your answer in its simplest form.",
+    "options": [
+      "A. 5/28",
+      "B. 9/28",
+      "C. 10/28",
+      "D. 5/14",
+      "E. 3/7"
+    ],
+    "correctAnswer": "D",
+    "explanation": "Pupils who read 3 or more books: 5 + 3 + 2 = 10. Total = 28. 10/28 = 5/14 in simplest form."
+  },
+  {
+    "id": 59,
+    "subject": "maths",
+    "topic": "data-handling-frequency-table",
+    "type": "multiple-choice",
+    "chartData": {
+      "type": "frequency-table",
+      "title": "Scores in a Spelling Test Out of 10",
+      "headers": ["Score", "Tally", "Frequency"],
+      "rows": [
+        ["6", "||", "2"],
+        ["7", "||||| |", "6"],
+        ["8", "||||| |||", "8"],
+        ["9", "|||||", "5"],
+        ["10", "|||", "3"]
+      ]
+    },
+    "question": "What is the total number of pupils who scored 8 or above?",
+    "options": [
+      "A. 13",
+      "B. 14",
+      "C. 15",
+      "D. 16",
+      "E. 17"
+    ],
+    "correctAnswer": "D",
+    "explanation": "Pupils scoring 8 or above: 8 + 5 + 3 = 16 pupils."
+  },
+  {
+  "id": 60,
+  "subject": "maths",
+  "topic": "data-handling-frequency-table",
+  "type": "free-response",
+  "chartData": {
+    "type": "frequency-table",
+    "title": "Scores in a Spelling Test Out of 10",
+    "headers": ["Score", "Tally", "Frequency"],
+    "rows": [
+      ["6", "||", "2"],
+      ["7", "||||| |", "6"],
+      ["8", "||||| |||", "8"],
+      ["9", "|||||", "5"],
+      ["10", "|||", "3"]
+    ]
+  },
+  "question": "What is the mean score in the spelling test? Give your answer to one decimal place.",
+  "correctAnswer": "8.0",
+  "explanation": "Total pupils = 2 + 6 + 8 + 5 + 3 = 24. Total marks = (6×2) + (7×6) + (8×8) + (9×5) + (10×3) = 12 + 42 + 64 + 45 + 30 = 193. Mean = 193 ÷ 24 = 8.0416... ≈ 8.0 to one decimal place."
+},
+{
+    "id": 61,
+    "subject": "maths",
+    "topic": "data-handling-timetable",
+    "type": "multiple-choice",
+    "chartData": {
+      "type": "timetable",
+      "title": "Train Timetable: Dublin to Belfast",
+      "headers": ["Station", "Train A", "Train B", "Train C", "Train D"],
+      "rows": [
+        ["Dublin", "06:45", "08:30", "11:15", "14:00"],
+        ["Drogheda", "07:22", "09:07", "11:52", "14:37"],
+        ["Dundalk", "07:48", "09:33", "12:18", "15:03"],
+        ["Newry", "08:15", "10:00", "12:45", "15:30"],
+        ["Belfast", "08:52", "10:37", "13:22", "16:07"]
+      ]
+    },
+    "question": "How long does Train C take to travel from Dublin to Belfast?",
+    "options": [
+      "A. 1 hour 57 minutes",
+      "B. 2 hours 2 minutes",
+      "C. 2 hours 7 minutes",
+      "D. 2 hours 12 minutes",
+      "E. 2 hours 17 minutes"
+    ],
+    "correctAnswer": "C",
+    "explanation": "Train C departs Dublin at 11:15 and arrives in Belfast at 13:22. From 11:15 to 13:15 = 2 hours, then 13:15 to 13:22 = 7 minutes. Total = 2 hours 7 minutes."
+  },
+  {
+    "id": 62,
+    "subject": "maths",
+    "topic": "data-handling-timetable",
+    "type": "multiple-choice",
+    "chartData": {
+      "type": "timetable",
+      "title": "Train Timetable: Dublin to Belfast",
+      "headers": ["Station", "Train A", "Train B", "Train C", "Train D"],
+      "rows": [
+        ["Dublin", "06:45", "08:30", "11:15", "14:00"],
+        ["Drogheda", "07:22", "09:07", "11:52", "14:37"],
+        ["Dundalk", "07:48", "09:33", "12:18", "15:03"],
+        ["Newry", "08:15", "10:00", "12:45", "15:30"],
+        ["Belfast", "08:52", "10:37", "13:22", "16:07"]
+      ]
+    },
+    "question": "Ciara arrives at Dundalk station at 09:20. What is the earliest train she can catch to Belfast, and at what time will she arrive?",
+    "options": [
+      "A. Train A, arriving 08:52",
+      "B. Train B, arriving 10:37",
+      "C. Train C, arriving 13:22",
+      "D. Train B, arriving 09:33",
+      "E. Train C, arriving 12:45"
+    ],
+    "correctAnswer": "B",
+    "explanation": "Train A departs Dundalk at 07:48 — already gone. Train B departs Dundalk at 09:33, which is after 09:20. Ciara can catch Train B and arrives in Belfast at 10:37."
+  },
+  {
+    "id": 63,
+    "subject": "maths",
+    "topic": "data-handling-timetable",
+    "type": "multiple-choice",
+    "chartData": {
+      "type": "timetable",
+      "title": "Train Timetable: Dublin to Belfast",
+      "headers": ["Station", "Train A", "Train B", "Train C", "Train D"],
+      "rows": [
+        ["Dublin", "06:45", "08:30", "11:15", "14:00"],
+        ["Drogheda", "07:22", "09:07", "11:52", "14:37"],
+        ["Dundalk", "07:48", "09:33", "12:18", "15:03"],
+        ["Newry", "08:15", "10:00", "12:45", "15:30"],
+        ["Belfast", "08:52", "10:37", "13:22", "16:07"]
+      ]
+    },
+    "question": "How long does it take any train to travel from Newry to Belfast?",
+    "options": [
+      "A. 33 minutes",
+      "B. 35 minutes",
+      "C. 37 minutes",
+      "D. 39 minutes",
+      "E. 41 minutes"
+    ],
+    "correctAnswer": "C",
+    "explanation": "Checking Train A: Newry 08:15 → Belfast 08:52 = 37 minutes. Checking Train B: 10:00 → 10:37 = 37 minutes. All trains take 37 minutes from Newry to Belfast."
+  },
+  {
+    "id": 64,
+    "subject": "maths",
+    "topic": "data-handling-timetable",
+    "type": "multiple-choice",
+    "chartData": {
+      "type": "timetable",
+      "title": "School Day Timetable",
+      "headers": ["Period", "Start", "End"],
+      "rows": [
+        ["Registration", "08:45", "09:00"],
+        ["Period 1", "09:00", "09:50"],
+        ["Period 2", "09:50", "10:40"],
+        ["Break", "10:40", "11:00"],
+        ["Period 3", "11:00", "11:50"],
+        ["Period 4", "11:50", "12:40"],
+        ["Lunch", "12:40", "13:25"],
+        ["Period 5", "13:25", "14:15"],
+        ["Period 6", "14:15", "15:05"]
+      ]
+    },
+    "question": "How many minutes of lesson time (not including registration, break or lunch) are there in the school day?",
+    "options": [
+      "A. 270 minutes",
+      "B. 280 minutes",
+      "C. 290 minutes",
+      "D. 300 minutes",
+      "E. 310 minutes"
+    ],
+    "correctAnswer": "D",
+    "explanation": "Each of the 6 periods lasts 50 minutes. 6 × 50 = 300 minutes of lesson time."
+  },
+  {
+    "id": 65,
+    "subject": "maths",
+    "topic": "data-handling-timetable",
+    "type": "free-response",
+    "chartData": {
+      "type": "timetable",
+      "title": "Train Timetable: Dublin to Belfast",
+      "headers": ["Station", "Train A", "Train B", "Train C", "Train D"],
+      "rows": [
+        ["Dublin", "06:45", "08:30", "11:15", "14:00"],
+        ["Drogheda", "07:22", "09:07", "11:52", "14:37"],
+        ["Dundalk", "07:48", "09:33", "12:18", "15:03"],
+        ["Newry", "08:15", "10:00", "12:45", "15:30"],
+        ["Belfast", "08:52", "10:37", "13:22", "16:07"]
+      ]
+    },
+    "question": "Liam needs to be in Belfast by 13:00. What is the latest train he can catch from Dublin, and at what time must he be at Dublin station?",
+    "correctAnswer": "Train B, departing Dublin at 08:30",
+    "explanation": "Train B arrives Belfast at 10:37 ✓ (before 13:00). Train C arrives Belfast at 13:22 ✗ (too late). The latest train Liam can catch is Train B, so he must be at Dublin station by 08:30."
+  },
+  {
+    "id": 66,
+    "subject": "maths",
+    "topic": "data-handling-two-way-table",
+    "type": "multiple-choice",
+    "chartData": {
+      "type": "two-way-table",
+      "title": "Pupils Choosing Art or Music as Their Favourite Subject",
+      "cornerLabel": "Subject / Year",
+      "columnHeaders": ["Year 5", "Year 6", "Year 7", "Total"],
+      "rowHeaders": ["Art", "Music", "Total"],
+      "rows": [
+        ["18", "24", "21", "63"],
+        ["12", "16", "29", "57"],
+        ["30", "40", "50", "120"]
+      ]
+    },
+    "question": "How many Year 7 pupils chose Music?",
+    "options": [
+      "A. 21",
+      "B. 24",
+      "C. 29",
+      "D. 31",
+      "E. 57"
+    ],
+    "correctAnswer": "C",
+    "explanation": "Reading from the Music row and Year 7 column: 29 pupils chose Music in Year 7."
+  },
+  {
+    "id": 67,
+    "subject": "maths",
+    "topic": "data-handling-two-way-table",
+    "type": "multiple-choice",
+    "chartData": {
+      "type": "two-way-table",
+      "title": "Pupils Choosing Art or Music as Their Favourite Subject",
+      "cornerLabel": "Subject / Year",
+      "columnHeaders": ["Year 5", "Year 6", "Year 7", "Total"],
+      "rowHeaders": ["Art", "Music", "Total"],
+      "rows": [
+        ["18", "24", "21", "63"],
+        ["12", "16", "29", "57"],
+        ["30", "40", "50", "120"]
+      ]
+    },
+    "question": "What percentage of all pupils chose Art as their favourite subject?",
+    "options": [
+      "A. 47.5%",
+      "B. 50%",
+      "C. 52.5%",
+      "D. 55%",
+      "E. 57.5%"
+    ],
+    "correctAnswer": "C",
+    "explanation": "63 out of 120 pupils chose Art. 63 ÷ 120 × 100 = 52.5%."
+  },
+  {
+    "id": 68,
+    "subject": "maths",
+    "topic": "data-handling-two-way-table",
+    "type": "multiple-choice",
+    "chartData": {
+      "type": "two-way-table",
+      "title": "Pupils Choosing Art or Music as Their Favourite Subject",
+      "cornerLabel": "Subject / Year",
+      "columnHeaders": ["Year 5", "Year 6", "Year 7", "Total"],
+      "rowHeaders": ["Art", "Music", "Total"],
+      "rows": [
+        ["18", "24", "21", "63"],
+        ["12", "16", "29", "57"],
+        ["30", "40", "50", "120"]
+      ]
+    },
+    "question": "How many more Year 6 pupils chose Art than Music?",
+    "options": [
+      "A. 6",
+      "B. 7",
+      "C. 8",
+      "D. 9",
+      "E. 10"
+    ],
+    "correctAnswer": "C",
+    "explanation": "Year 6 Art = 24, Year 6 Music = 16. 24 − 16 = 8 more pupils chose Art."
+  },
+  {
+    "id": 69,
+    "subject": "maths",
+    "topic": "data-handling-two-way-table",
+    "type": "multiple-choice",
+    "chartData": {
+      "type": "two-way-table",
+      "title": "Children Attending a Sports Camp — Morning or Afternoon Sessions",
+      "cornerLabel": "Session / Age",
+      "columnHeaders": ["Age 8–9", "Age 10–11", "Age 12–13", "Total"],
+      "rowHeaders": ["Morning", "Afternoon", "Total"],
+      "rows": [
+        ["15", "22", "13", "50"],
+        ["10", "18", "22", "50"],
+        ["25", "40", "35", "100"]
+      ]
+    },
+    "question": "What fraction of Age 10–11 children attended the Afternoon session? Give your answer in its simplest form.",
+    "options": [
+      "A. 18/40",
+      "B. 9/20",
+      "C. 11/20",
+      "D. 2/5",
+      "E. 7/20"
+    ],
+    "correctAnswer": "B",
+    "explanation": "18 out of 40 Age 10–11 children attended the Afternoon session. 18/40 simplifies by dividing both by 2: 9/20."
+  },
+  {
+    "id": 70,
+    "subject": "maths",
+    "topic": "data-handling-two-way-table",
+    "type": "free-response",
+    "chartData": {
+      "type": "two-way-table",
+      "title": "Children Attending a Sports Camp — Morning or Afternoon Sessions",
+      "cornerLabel": "Session / Age",
+      "columnHeaders": ["Age 8–9", "Age 10–11", "Age 12–13", "Total"],
+      "rowHeaders": ["Morning", "Afternoon", "Total"],
+      "rows": [
+        ["15", "22", "13", "50"],
+        ["10", "18", "22", "50"],
+        ["25", "40", "35", "100"]
+      ]
+    },
+    "question": "What percentage of all children at the sports camp were aged 12–13?",
+    "correctAnswer": "35%",
+    "explanation": "35 out of 100 children were aged 12–13. 35 ÷ 100 × 100 = 35%."
+  },
+  {
+    "id": 71,
+    "subject": "maths",
+    "topic": "data-handling-venn-diagram",
+    "type": "multiple-choice",
+    "chartData": {
+      "type": "venn-diagram",
+      "title": "Pupils Who Own a Dog and/or a Cat",
+      "leftLabel": "Dog",
+      "rightLabel": "Cat",
+      "leftItems": ["Adam", "Beth", "Carl", "Diane"],
+      "sharedItems": ["Eve", "Frank", "Grace"],
+      "rightItems": ["Harry", "Isla"]
+    },
+    "question": "How many pupils own only a dog?",
+    "options": [
+      "A. 3",
+      "B. 4",
+      "C. 5",
+      "D. 6",
+      "E. 7"
+    ],
+    "correctAnswer": "B",
+    "explanation": "The left circle only (not the overlap) contains Adam, Beth, Carl and Diane — 4 pupils who own only a dog."
+  },
+  {
+    "id": 72,
+    "subject": "maths",
+    "topic": "data-handling-venn-diagram",
+    "type": "multiple-choice",
+    "chartData": {
+      "type": "venn-diagram",
+      "title": "Pupils Who Own a Dog and/or a Cat",
+      "leftLabel": "Dog",
+      "rightLabel": "Cat",
+      "leftItems": ["Adam", "Beth", "Carl", "Diane"],
+      "sharedItems": ["Eve", "Frank", "Grace"],
+      "rightItems": ["Harry", "Isla"]
+    },
+    "question": "How many pupils own at least one pet?",
+    "options": [
+      "A. 7",
+      "B. 8",
+      "C. 9",
+      "D. 10",
+      "E. 11"
+    ],
+    "correctAnswer": "C",
+    "explanation": "Left only = 4, shared = 3, right only = 2. Total = 4 + 3 + 2 = 9 pupils own at least one pet."
+  },
+  {
+    "id": 73,
+    "subject": "maths",
+    "topic": "data-handling-venn-diagram",
+    "type": "multiple-choice",
+    "chartData": {
+      "type": "venn-diagram",
+      "title": "Pupils Who Own a Dog and/or a Cat",
+      "leftLabel": "Dog",
+      "rightLabel": "Cat",
+      "leftItems": ["Adam", "Beth", "Carl", "Diane"],
+      "sharedItems": ["Eve", "Frank", "Grace"],
+      "rightItems": ["Harry", "Isla"]
+    },
+    "question": "What fraction of all pupils in the Venn diagram own a cat? Give your answer in its simplest form.",
+    "options": [
+      "A. 2/9",
+      "B. 3/9",
+      "C. 5/9",
+      "D. 4/9",
+      "E. 1/3"
+    ],
+    "correctAnswer": "C",
+    "explanation": "Pupils who own a cat = shared + right only = 3 + 2 = 5. Total pupils = 9. Fraction = 5/9."
+  },
+  {
+    "id": 74,
+    "subject": "maths",
+    "topic": "data-handling-venn-diagram",
+    "type": "multiple-choice",
+    "chartData": {
+      "type": "venn-diagram",
+      "title": "Pupils Who Play a String and/or Wind Instrument",
+      "leftLabel": "String",
+      "rightLabel": "Wind",
+      "leftItems": ["Liam", "Noah", "Olivia", "Phoebe", "Quinn"],
+      "sharedItems": ["Rosa", "Sam"],
+      "rightItems": ["Tara", "Uma", "Victor"]
+    },
+    "question": "How many more pupils play only a string instrument than only a wind instrument?",
+    "options": [
+      "A. 1",
+      "B. 2",
+      "C. 3",
+      "D. 4",
+      "E. 5"
+    ],
+    "correctAnswer": "B",
+    "explanation": "String only = 5 (Liam, Noah, Olivia, Phoebe, Quinn). Wind only = 3 (Tara, Uma, Victor). 5 − 3 = 2 more pupils play only a string instrument."
+  },
+  {
+    "id": 75,
+    "subject": "maths",
+    "topic": "data-handling-venn-diagram",
+    "type": "free-response",
+    "chartData": {
+      "type": "venn-diagram",
+      "title": "Pupils Who Play a String and/or Wind Instrument",
+      "leftLabel": "String",
+      "rightLabel": "Wind",
+      "leftItems": ["Liam", "Noah", "Olivia", "Phoebe", "Quinn"],
+      "sharedItems": ["Rosa", "Sam"],
+      "rightItems": ["Tara", "Uma", "Victor"]
+    },
+    "question": "What percentage of all pupils in the Venn diagram play both a string and a wind instrument?",
+    "correctAnswer": "20%",
+    "explanation": "Pupils who play both = 2 (Rosa and Sam). Total pupils = 5 + 2 + 3 = 10. 2 ÷ 10 × 100 = 20%."
+  },
+  {
+    "id": 76,
+    "subject": "maths",
+    "topic": "money-and-word-problems",
+    "type": "multiple-choice",
+    "question": "A school trip costs £14.50 per pupil. There are 28 pupils going on the trip. What is the total cost?",
+    "options": [
+      "A. £392.00",
+      "B. £400.00",
+      "C. £406.00",
+      "D. £410.00",
+      "E. £416.00"
+    ],
+    "correctAnswer": "C",
+    "explanation": "£14.50 × 28 = £14 × 28 + £0.50 × 28 = £392 + £14 = £406.00."
+  },
+  {
+    "id": 77,
+    "subject": "maths",
+    "topic": "money-and-word-problems",
+    "type": "multiple-choice",
+    "question": "Aoife buys 3 books at £6.99 each and a bookmark for £1.25. She pays with a £25 note. How much change does she receive?",
+    "options": [
+      "A. £2.53",
+      "B. £2.78",
+      "C. £3.03",
+      "D. £3.28",
+      "E. £3.53"
+    ],
+    "correctAnswer": "B",
+    "explanation": "3 × £6.99 = £20.97. £20.97 + £1.25 = £22.22. Change = £25.00 − £22.22 = £2.78."
+  },
+  {
+    "id": 78,
+    "subject": "maths",
+    "topic": "money-and-word-problems",
+    "type": "multiple-choice",
+    "question": "A supermarket sells orange juice in two sizes. A 1.5 litre bottle costs £1.80 and a 2.5 litre bottle costs £2.75. Which bottle is better value, and by how much per litre?",
+    "options": [
+      "A. The 1.5 litre bottle by 10p per litre",
+      "B. The 2.5 litre bottle by 10p per litre",
+      "C. The 2.5 litre bottle by 14p per litre",
+      "D. The 1.5 litre bottle by 14p per litre",
+      "E. Both bottles are the same value"
+    ],
+    "correctAnswer": "B",
+    "explanation": "1.5 litre: £1.80 ÷ 1.5 = £1.20 per litre. 2.5 litre: £2.75 ÷ 2.5 = £1.10 per litre. The 2.5 litre bottle is better value by £1.20 − £1.10 = £0.10 (10p) per litre."
+  },
+  {
+    "id": 79,
+    "subject": "maths",
+    "topic": "money-and-word-problems",
+    "type": "multiple-choice",
+    "question": "A cinema ticket costs £8.40 for adults and £5.60 for children. A family of 2 adults and 3 children buy tickets. What is the total cost?",
+    "options": [
+      "A. £32.00",
+      "B. £33.60",
+      "C. £34.80",
+      "D. £35.40",
+      "E. £36.00"
+    ],
+    "correctAnswer": "B",
+    "explanation": "2 adults: 2 × £8.40 = £16.80. 3 children: 3 × £5.60 = £16.80. Total = £16.80 + £16.80 = £33.60."
+  },
+  {
+    "id": 80,
+    "subject": "maths",
+    "topic": "money-and-word-problems",
+    "type": "free-response",
+    "question": "A shop sells pens in packs of 4 for £2.60 or individually for 75p each. How much money do you save by buying one pack of 4 instead of 4 individual pens?",
+    "correctAnswer": "40p",
+    "explanation": "4 individual pens: 4 × 75p = £3.00. One pack: £2.60. Saving = £3.00 − £2.60 = £0.40 = 40p."
+  },
+  {
+    "id": 81,
+    "subject": "maths",
+    "topic": "probability",
+    "type": "multiple-choice",
+    "question": "A bag contains 3 red counters, 5 blue counters and 2 yellow counters. A counter is picked at random. What is the probability of picking a blue counter?",
+    "options": [
+      "A. 1/5",
+      "B. 1/4",
+      "C. 1/2",
+      "D. 3/10",
+      "E. 5/10"
+    ],
+    "correctAnswer": "C",
+    "explanation": "Total counters = 3 + 5 + 2 = 10. P(blue) = 5/10 = 1/2."
+  },
+  {
+    "id": 82,
+    "subject": "maths",
+    "topic": "probability",
+    "type": "multiple-choice",
+    "question": "A fair six-sided dice is rolled. What is the probability of rolling a factor of 12?",
+    "options": [
+      "A. 1/6",
+      "B. 1/3",
+      "C. 1/2",
+      "D. 2/3",
+      "E. 5/6"
+    ],
+    "correctAnswer": "E",
+    "explanation": "Factors of 12 that appear on a dice (1–6): 1, 2, 3, 4, 6 — that is 5 numbers. P(factor of 12) = 5/6."
+  },
+  {
+    "id": 83,
+    "subject": "maths",
+    "topic": "probability",
+    "type": "multiple-choice",
+    "question": "A spinner has 8 equal sections numbered 1 to 8. What is the probability of spinning an even number or the number 5?",
+    "options": [
+      "A. 1/2",
+      "B. 4/8",
+      "C. 5/8",
+      "D. 3/4",
+      "E. 6/8"
+    ],
+    "correctAnswer": "C",
+    "explanation": "Even numbers on the spinner: 2, 4, 6, 8 — that is 4 numbers. Plus the number 5 — that is 1 more. Total favourable outcomes = 5. P = 5/8."
+  },
+  {
+    "id": 84,
+    "subject": "maths",
+    "topic": "probability",
+    "type": "multiple-choice",
+    "question": "There are 20 pupils in a class. 7 have brown hair, 8 have blonde hair and the rest have black hair. One pupil is chosen at random. What is the probability they have black hair?",
+    "options": [
+      "A. 1/4",
+      "B. 3/20",
+      "C. 1/5",
+      "D. 7/20",
+      "E. 2/5"
+    ],
+    "correctAnswer": "A",
+    "explanation": "Black hair pupils = 20 − 7 − 8 = 5. P(black hair) = 5/20 = 1/4."
+  },
+  {
+    "id": 85,
+    "subject": "maths",
+    "topic": "probability",
+    "type": "free-response",
+    "question": "A bag contains only red and green counters. The probability of picking a red counter is 3/8. If there are 24 counters in the bag, how many green counters are there?",
+    "correctAnswer": "15",
+    "explanation": "P(red) = 3/8, so number of red counters = 3/8 × 24 = 9. Green counters = 24 − 9 = 15."
+  },
+  {
+    "id": 86,
+    "subject": "english",
+    "topic": "punctuation",
+    "type": "multiple-choice",
+    "question": "Which sentence uses apostrophes correctly?",
+    "options": [
+      "A. The boys' football boots were muddy after the match.",
+      "B. The boy's football boots' were muddy after the match.",
+      "C. The boys football boots were muddy after the match.",
+      "D. The boys's football boots were muddy after the match.",
+      "E. The boy's' football boots were muddy after the match."
+    ],
+    "correctAnswer": "A",
+    "explanation": "'Boys'' is the correct plural possessive — the boots belonging to multiple boys. No apostrophe is needed on 'boots' as it is simply a plural noun."
+  },
+  {
+    "id": 87,
+    "subject": "english",
+    "topic": "punctuation",
+    "type": "multiple-choice",
+    "question": "Which sentence uses commas correctly?",
+    "options": [
+      "A. We packed sandwiches crisps, apples and juice for the picnic.",
+      "B. We packed sandwiches, crisps, apples, and juice for the picnic.",
+      "C. We packed, sandwiches, crisps apples and juice for the picnic.",
+      "D. We packed sandwiches, crisps apples and, juice for the picnic.",
+      "E. We packed sandwiches crisps apples and juice, for the picnic."
+    ],
+    "correctAnswer": "B",
+    "explanation": "Commas correctly separate each item in the list. Option B is the most consistently punctuated, with commas after each item including before the final 'and'."
+  },
+  {
+    "id": 88,
+    "subject": "english",
+    "topic": "punctuation",
+    "type": "multiple-choice",
+    "question": "Which sentence uses speech marks and punctuation correctly?",
+    "options": [
+      "A. \"I can't find my homework anywhere, said Callum.\"",
+      "B. \"I can't find my homework anywhere\" said Callum.",
+      "C. \"I can't find my homework anywhere,\" said Callum.",
+      "D. \"I can't find my homework anywhere\". Said Callum.",
+      "E. I can't find my homework anywhere, \"said Callum.\""
+    ],
+    "correctAnswer": "C",
+    "explanation": "The comma belongs inside the closing speech mark, and 'said' begins in lower case as it is a reporting clause continuing the same sentence."
+  },
+  {
+    "id": 89,
+    "subject": "english",
+    "topic": "punctuation",
+    "type": "multiple-choice",
+    "question": "Which sentence uses a semicolon correctly?",
+    "options": [
+      "A. The snow fell heavily all night; by morning the roads were completely blocked.",
+      "B. The snow fell heavily; all night by morning the roads were completely blocked.",
+      "C. The snow; fell heavily all night by morning the roads were completely blocked.",
+      "D. The snow fell heavily all night by; morning the roads were completely blocked.",
+      "E. The snow fell heavily all night by morning; the roads, were completely blocked."
+    ],
+    "correctAnswer": "A",
+    "explanation": "A semicolon correctly joins two independent clauses that are closely related in meaning. Both clauses on either side of the semicolon in A are grammatically complete sentences."
+  },
+  {
+    "id": 90,
+    "subject": "english",
+    "topic": "punctuation",
+    "type": "multiple-choice",
+    "question": "Which sentence uses a colon correctly?",
+    "options": [
+      "A. You will need to bring: the following items a sleeping bag, a torch and warm clothes.",
+      "B. You will need to bring the following items, a sleeping bag: a torch and warm clothes.",
+      "C. You will need to bring the following items: a sleeping bag, a torch and warm clothes.",
+      "D. You will need to bring the following: items a sleeping bag a torch and warm clothes.",
+      "E. You will need to: bring the following items a sleeping bag, a torch and warm clothes."
+    ],
+    "correctAnswer": "C",
+    "explanation": "A colon is correctly used after a complete introductory clause to introduce a list. The colon should not interrupt the flow of the sentence before the list begins."
+  },
+  {
+    "id": 91,
+    "subject": "english",
+    "topic": "grammar",
+    "type": "multiple-choice",
+    "question": "Which sentence is written in the correct simple past tense?",
+    "options": [
+      "A. The children runned across the playground at breaktime.",
+      "B. The children run across the playground at breaktime.",
+      "C. The children ran across the playground at breaktime.",
+      "D. The children were run across the playground at breaktime.",
+      "E. The children has run across the playground at breaktime."
+    ],
+    "correctAnswer": "C",
+    "explanation": "'Ran' is the correct irregular past tense form of 'run'. 'Runned' is a common error; 'run' is present tense; 'were run' is passive voice; 'has run' is present perfect."
+  },
+  {
+    "id": 92,
+    "subject": "english",
+    "topic": "grammar",
+    "type": "multiple-choice",
+    "question": "Which sentence shows correct subject-verb agreement?",
+    "options": [
+      "A. The pack of wolves were howling at the moon.",
+      "B. The pack of wolves was howling at the moon.",
+      "C. The pack of wolves are howling at the moon.",
+      "D. The pack of wolves have howling at the moon.",
+      "E. The pack of wolves be howling at the moon."
+    ],
+    "correctAnswer": "B",
+    "explanation": "The subject is 'pack', which is a collective noun treated as singular. Therefore the singular verb 'was' is correct, not 'were' or 'are'."
+  },
+  {
+    "id": 93,
+    "subject": "english",
+    "topic": "grammar",
+    "type": "multiple-choice",
+    "question": "Which sentence is written in the passive voice?",
+    "options": [
+      "A. The chef prepared a delicious meal for the guests.",
+      "B. The guests enjoyed every course of the meal.",
+      "C. A delicious meal was prepared by the chef.",
+      "D. The chef had spent all morning cooking.",
+      "E. Everyone praised the chef for his cooking."
+    ],
+    "correctAnswer": "C",
+    "explanation": "In a passive sentence, the object of the action becomes the subject. Here, 'a delicious meal' (the thing acted upon) is the subject, and the doer ('the chef') follows 'by'."
+  },
+  {
+    "id": 94,
+    "subject": "english",
+    "topic": "grammar",
+    "type": "multiple-choice",
+    "question": "Which word in this sentence is an adverb? 'She quietly closed the creaky door behind her.'",
+    "options": [
+      "A. creaky",
+      "B. closed",
+      "C. quietly",
+      "D. behind",
+      "E. door"
+    ],
+    "correctAnswer": "C",
+    "explanation": "'Quietly' is an adverb because it modifies the verb 'closed', telling us how she closed the door. 'Creaky' is an adjective; 'closed' is a verb; 'behind' is a preposition; 'door' is a noun."
+  },
+  {
+    "id": 95,
+    "subject": "english",
+    "topic": "grammar",
+    "type": "multiple-choice",
+    "question": "Which sentence uses the correct verb tense throughout?",
+    "options": [
+      "A. We walked to the park and play on the swings for an hour.",
+      "B. We walk to the park and played on the swings for an hour.",
+      "C. We walked to the park and played on the swings for an hour.",
+      "D. We were walk to the park and played on the swings for an hour.",
+      "E. We walked to the park and will play on the swings for an hour."
+    ],
+    "correctAnswer": "C",
+    "explanation": "Both verbs must be in the same tense. 'Walked' and 'played' are both simple past tense, making option C the only sentence with consistent tense throughout."
+  },
+  {
+    "id": 96,
+    "subject": "english",
+    "topic": "spelling",
+    "type": "multiple-choice",
+    "question": "Which sentence contains a correctly spelled word to fill the gap? 'The scientist made an important _____ in her laboratory.'",
+    "options": [
+      "A. descovery",
+      "B. discoverry",
+      "C. discovery",
+      "D. discoveriy",
+      "E. discoverie"
+    ],
+    "correctAnswer": "C",
+    "explanation": "'Discovery' is the correct spelling. A common error is to double the 'r' or replace the final 'y' with 'ie'. The word follows the pattern: discover + y."
+  },
+  {
+    "id": 97,
+    "subject": "english",
+    "topic": "spelling",
+    "type": "multiple-choice",
+    "question": "Which word is spelled correctly?",
+    "options": [
+      "A. neccessary",
+      "B. necesary",
+      "C. neccesary",
+      "D. necessary",
+      "E. necessery"
+    ],
+    "correctAnswer": "D",
+    "explanation": "'Necessary' is correctly spelled with one 'c' and two 's's. A useful memory trick is: one Collar and two Socks (1 c, 2 s)."
+  },
+  {
+    "id": 98,
+    "subject": "english",
+    "topic": "spelling",
+    "type": "multiple-choice",
+    "question": "Which sentence contains a correctly spelled word to fill the gap? 'The head teacher gave a short _____ at the school assembly.'",
+    "options": [
+      "A. speach",
+      "B. speetch",
+      "C. spe ech",
+      "D. speech",
+      "E. speach"
+    ],
+    "correctAnswer": "D",
+    "explanation": "'Speech' is correctly spelled. The 'ee' sound is spelled 'ee' not 'ea' in this word. Options A and E are the same misspelling; B and C are nonsense forms."
+  },
+  {
+    "id": 99,
+    "subject": "english",
+    "topic": "spelling",
+    "type": "multiple-choice",
+    "question": "Which word uses the correct prefix to mean 'not possible'?",
+    "options": [
+      "A. unpossible",
+      "B. dispossible",
+      "C. impossible",
+      "D. inpossible",
+      "E. mispossible"
+    ],
+    "correctAnswer": "C",
+    "explanation": "The correct prefix for 'possible' is 'im-', giving 'impossible'. The prefix 'im-' is used before root words beginning with 'p' or 'm'. 'Un-', 'dis-', 'in-' and 'mis-' do not combine correctly with 'possible'."
+  },
+  {
+    "id": 100,
+    "subject": "english",
+    "topic": "spelling",
+    "type": "multiple-choice",
+    "question": "Which sentence contains the correct spelling of the underlined word? 'She felt very (embarassed / embarrassed / embarrased / embarassed / embarrased) when she tripped on stage.'",
+    "options": [
+      "A. embarassed",
+      "B. embarrassed",
+      "C. embarrased",
+      "D. embarassed",
+      "E. embarrased"
+    ],
+    "correctAnswer": "B",
+    "explanation": "'Embarrassed' has a double 'r' and a double 's'. A useful memory trick is: it is Really Really Silly to get embarrassed (double r, double s)."
+  },
+  {
+    "id": 101,
+    "subject": "english",
+    "topic": "vocabulary",
+    "type": "multiple-choice",
+    "question": "Which word is the closest synonym for 'exhausted'?",
+    "options": [
+      "A. energetic",
+      "B. weary",
+      "C. anxious",
+      "D. cheerful",
+      "E. restless"
+    ],
+    "correctAnswer": "B",
+    "explanation": "'Weary' means extremely tired, making it the closest synonym for 'exhausted'. 'Energetic' is an antonym; 'anxious' means worried; 'cheerful' means happy; 'restless' means unable to keep still."
+  },
+  {
+    "id": 102,
+    "subject": "english",
+    "topic": "vocabulary",
+    "type": "multiple-choice",
+    "question": "Which word is the best antonym for 'generous'?",
+    "options": [
+      "A. kind",
+      "B. wealthy",
+      "C. selfish",
+      "D. gentle",
+      "E. grateful"
+    ],
+    "correctAnswer": "C",
+    "explanation": "'Selfish' means concerned only with oneself and unwilling to share, making it the best antonym for 'generous'. The other options are not opposites of generous."
+  },
+  {
+    "id": 103,
+    "subject": "english",
+    "topic": "vocabulary",
+    "type": "multiple-choice",
+    "question": "What does the word 'reluctant' mean in this sentence? 'Mia was reluctant to jump into the cold water, even though her friends were already swimming.'",
+    "options": [
+      "A. eager and excited",
+      "B. unable to move",
+      "C. unwilling or hesitant",
+      "D. frightened and crying",
+      "E. happy to take part"
+    ],
+    "correctAnswer": "C",
+    "explanation": "'Reluctant' means unwilling or hesitant to do something. The context clue is that her friends were already swimming but Mia had not yet jumped in, suggesting she was holding back."
+  },
+  {
+    "id": 104,
+    "subject": "english",
+    "topic": "vocabulary",
+    "type": "multiple-choice",
+    "question": "Which word best completes the analogy? 'Petal is to flower as page is to _____.'",
+    "options": [
+      "A. pen",
+      "B. library",
+      "C. word",
+      "D. book",
+      "E. reading"
+    ],
+    "correctAnswer": "D",
+    "explanation": "A petal is a part of a flower, just as a page is a part of a book. This is a part-to-whole analogy. 'Pen' and 'reading' relate to writing and books generally but do not share the same part-to-whole relationship."
+  },
+  {
+    "id": 105,
+    "subject": "english",
+    "topic": "vocabulary",
+    "type": "multiple-choice",
+    "question": "Which word most precisely replaces 'said' in this sentence? 'Get out of my way!' _____ the angry footballer as he pushed through the crowd.'",
+    "options": [
+      "A. whispered",
+      "B. muttered",
+      "C. bellowed",
+      "D. giggled",
+      "E. suggested"
+    ],
+    "correctAnswer": "C",
+    "explanation": "'Bellowed' means to shout loudly and aggressively, which best fits the context of an angry person pushing through a crowd. 'Whispered' and 'muttered' imply quietness; 'giggled' implies amusement; 'suggested' implies calm discussion."
+  },
+{
+    "id": 106,
+    "subject": "english",
+    "topic": "comprehension",
+    "type": "multiple-choice",
+    "passageId": "p2",
+    "question": "Why did the sunlit world above the submarine fade to black?",
+    "options": [
+      "A. The submarine's lights had been switched off.",
+      "B. The submarine was sinking deeper into the ocean.",
+      "C. A storm had broken out on the surface.",
+      "D. The porthole glass was too thick to see through.",
+      "E. Night had fallen while they were underwater."
+    ],
+    "correctAnswer": "B",
+    "explanation": "The passage states 'the deeper they sank, the more the sunlit world above faded to black', directly linking the darkness to the submarine's descent."
+  },
+  {
+    "id": 107,
+    "subject": "english",
+    "topic": "comprehension",
+    "type": "multiple-choice",
+    "passageId": "p2",
+    "question": "How does the passage describe the jellyfish that drifted past the window?",
+    "options": [
+      "A. Enormous and bright red, with long trailing tentacles.",
+      "B. Tiny and colourless, darting quickly through the water.",
+      "C. Round and silver, flashing like a mirror in the dark.",
+      "D. The size of a dinner plate, with a translucent body glowing blue-green.",
+      "E. The size of a football, with a body that was completely black."
+    ],
+    "correctAnswer": "D",
+    "explanation": "The passage describes the jellyfish as 'the size of a dinner plate, its translucent body glowing an eerie blue-green in the pitch darkness'."
+  },
+  {
+    "id": 108,
+    "subject": "english",
+    "topic": "comprehension",
+    "type": "multiple-choice",
+    "passageId": "p2",
+    "question": "According to Rosa's father, what is bioluminescence?",
+    "options": [
+      "A. When a creature produces its own light.",
+      "B. When deep-sea creatures communicate using colour.",
+      "C. When sea plants glow due to chemicals in the water.",
+      "D. When a submarine uses special lights to see in the dark.",
+      "E. When jellyfish reflect light from the surface."
+    ],
+    "correctAnswer": "A",
+    "explanation": "Rosa's father explains, 'They produce their own light. It's called bioluminescence', making A the correct answer."
+  },
+  {
+    "id": 109,
+    "subject": "english",
+    "topic": "comprehension",
+    "type": "multiple-choice",
+    "passageId": "p2",
+    "question": "How did Rosa react when she first saw the jellyfish?",
+    "options": [
+      "A. She screamed and moved away from the window.",
+      "B. She smiled and clapped her hands with excitement.",
+      "C. She gasped in surprise and amazement.",
+      "D. She calmly took out her notebook and began writing.",
+      "E. She asked her father what the creature was called."
+    ],
+    "correctAnswer": "C",
+    "explanation": "The passage states simply 'Rosa gasped', indicating she was surprised and in awe."
+  },
+  {
+    "id": 110,
+    "subject": "english",
+    "topic": "comprehension",
+    "type": "multiple-choice",
+    "passageId": "p2",
+    "question": "Which of the following did Rosa and her father see on the ocean floor?",
+    "options": [
+      "A. Colourful coral reefs and tropical fish.",
+      "B. Sunken ships and scattered treasure.",
+      "C. Giant squid moving between tall rocks.",
+      "D. Dark sand and schools of glowing jellyfish.",
+      "E. Pale rocks, waving sea plants, blind fish and tube worms."
+    ],
+    "correctAnswer": "E",
+    "explanation": "The passage describes the ocean floor as having 'pale rocks and waving sea plants', 'small blind fish' and 'clusters of tube worms', all of which are included only in option E."
+  },
+  {
+    "id": 111,
+    "subject": "english",
+    "topic": "comprehension",
+    "type": "multiple-choice",
+    "passageId": "p2",
+    "question": "Which word best describes the tone of Rosa's father when he explained bioluminescence?",
+    "options": [
+      "A. Frightened",
+      "B. Calm",
+      "C. Impatient",
+      "D. Boastful",
+      "E. Confused"
+    ],
+    "correctAnswer": "B",
+    "explanation": "The passage says her father 'explained quietly', suggesting a calm, measured tone rather than any emotional extreme."
+  },
+  {
+    "id": 112,
+    "subject": "english",
+    "topic": "comprehension",
+    "type": "multiple-choice",
+    "passageId": "p2",
+    "question": "Why did Rosa most likely reach for her notebook at the end of the passage?",
+    "options": [
+      "A. She wanted to draw a map of the ocean floor.",
+      "B. She needed to write a letter to her teacher.",
+      "C. She was bored and had nothing else to do.",
+      "D. She wanted to record everything she had observed.",
+      "E. Her father had asked her to take notes for him."
+    ],
+    "correctAnswer": "D",
+    "explanation": "The passage ends with 'She had a lot to write down', strongly implying Rosa wanted to record her remarkable observations. This is supported by her earlier reaction of amazement at everything she had seen."
+  },
+  {
+    "id": 113,
+    "subject": "english",
+    "topic": "comprehension",
+    "type": "free-response",
+    "passageId": "p2",
+    "question": "Where does this story take place? Use details from the passage to support your answer.",
+    "correctAnswer": "The story takes place inside a research submarine deep underwater in the ocean.",
+    "explanation": "The passage mentions a 'research submarine', a 'porthole', the submarine 'descending into darkness', and the ocean floor coming into view, all of which confirm the underwater setting."
+  },
+  {
+    "id": 114,
+    "subject": "english",
+    "topic": "comprehension",
+    "type": "free-response",
+    "passageId": "p2",
+    "question": "Rosa had studied deep-sea creatures at school. Why do you think seeing one in real life felt so different?",
+    "correctAnswer": "Seeing a real creature was far more vivid and surprising than reading about one in school.",
+    "explanation": "The passage says 'nothing had prepared her for seeing one in the wild', suggesting that real-life experience is more powerful and unexpected than classroom learning."
+  },
+  {
+    "id": 115,
+    "subject": "english",
+    "topic": "comprehension",
+    "type": "free-response",
+    "passageId": "p2",
+    "question": "Find and copy one word from the passage that means 'see-through' or 'clear'.",
+    "correctAnswer": "translucent",
+    "explanation": "'Translucent' is used in the passage to describe the jellyfish's body, meaning partially see-through or allowing light to pass through."
+  },
+  {
+    "id": 116,
+    "subject": "english",
+    "topic": "comprehension",
+    "type": "free-response",
+    "passageId": "p2",
+    "question": "How does the author create a sense of mystery and wonder in this passage? Give two examples from the text.",
+    "correctAnswer": "The author uses descriptions such as 'eerie blue-green' and 'pitch darkness' and phrases like 'strange, silent landscape' to create a mysterious and awe-inspiring atmosphere.",
+    "explanation": "Words like 'eerie', 'pitch darkness', and 'strange, silent landscape' all contribute to a sense of the unknown and the spectacular, drawing the reader into Rosa's experience of wonder."
+  },
+  {
+    "id": 117,
+    "subject": "english",
+    "topic": "comprehension",
+    "type": "free-response",
+    "passageId": "p2",
+    "question": "Describe the ocean floor as it is presented in the passage. Use your own words.",
+    "correctAnswer": "The ocean floor was a quiet, unusual place with pale rocks, swaying sea plants, small sightless fish and clusters of tube worms.",
+    "explanation": "The passage describes it as 'a strange, silent landscape of pale rocks and waving sea plants' with 'small blind fish' and 'clusters of tube worms swaying in the current'."
+  },
+  {
+    "id": 118,
+    "subject": "english",
+    "topic": "comprehension",
+    "type": "free-response",
+    "passageId": "p2",
+    "question": "Do you think Rosa enjoyed the experience in the submarine? Explain your answer using evidence from the passage.",
+    "correctAnswer": "Yes, Rosa enjoyed and was fascinated by the experience. She gasped at the jellyfish, and at the end she reached for her notebook because she had a lot to write down, showing her excitement and curiosity.",
+    "explanation": "Rosa's gasp, her sense of amazement that 'nothing had prepared her' for this, and her eagerness to record everything all suggest she found the experience thrilling and memorable."
+  },
+  {
+    "id": 119,
+    "subject": "english",
+    "topic": "comprehension",
+    "type": "multiple-choice",
+    "passageId": "p3",
+    "question": "How long had Edith been working at the post office?",
+    "options": [
+      "A. Thirteen years",
+      "B. Twenty years",
+      "C. Thirty-one years",
+      "D. Sixty-three years",
+      "E. Decades"
+    ],
+    "correctAnswer": "C",
+    "explanation": "The passage states clearly that Edith 'had done this for thirty-one years'."
+  },
+  {
+    "id": 120,
+    "subject": "english",
+    "topic": "comprehension",
+    "type": "multiple-choice",
+    "passageId": "p3",
+    "question": "Which detail from the passage best shows that the post office had not changed much over the years?",
+    "options": [
+      "A. Edith unlocked the door every morning at half past eight.",
+      "B. The village council had announced the post office would close.",
+      "C. Fewer and fewer people came through the door lately.",
+      "D. The same faded posters advertised stamps from decades ago.",
+      "E. Finn arrived with a handwritten petition that afternoon."
+    ],
+    "correctAnswer": "D",
+    "explanation": "The faded posters advertising stamps from decades ago directly illustrate how little the post office had changed over time. The other options describe recent events rather than evidence of the shop staying the same."
+  },
+  {
+    "id": 121,
+    "subject": "english",
+    "topic": "comprehension",
+    "type": "multiple-choice",
+    "passageId": "p3",
+    "question": "Why was the post office going to close?",
+    "options": [
+      "A. Edith had decided to retire after thirty-one years.",
+      "B. The building was too old and needed to be demolished.",
+      "C. The village council had announced it would shut at the end of the month.",
+      "D. Finn's petition had failed to gather enough signatures.",
+      "E. A new post office was being built on the other side of the village."
+    ],
+    "correctAnswer": "C",
+    "explanation": "The passage states 'the village council had announced that the post office would close at the end of the month'. No other reason is given in the text."
+  },
+  {
+    "id": 122,
+    "subject": "english",
+    "topic": "comprehension",
+    "type": "multiple-choice",
+    "passageId": "p3",
+    "question": "What did Edith do with the letter from the village council?",
+    "options": [
+      "A. She threw it away without reading it.",
+      "B. She read it once and left it on the counter.",
+      "C. She gave it to Finn to pass on to the villagers.",
+      "D. She read it three times, folded it and put it in her apron pocket.",
+      "E. She pinned it to the noticeboard for customers to read."
+    ],
+    "correctAnswer": "D",
+    "explanation": "The passage says 'Edith had read the letter three times, then folded it carefully and placed it in her apron pocket', showing she kept it private and close to her."
+  },
+  {
+    "id": 123,
+    "subject": "english",
+    "topic": "comprehension",
+    "type": "multiple-choice",
+    "passageId": "p3",
+    "question": "What does the detail 'her hands shook slightly as she counted out their change' tell us about Edith?",
+    "options": [
+      "A. She was cold because the post office had no heating.",
+      "B. She was angry with her customers for not helping.",
+      "C. She was upset and struggling to hide her emotions.",
+      "D. She was tired after working since early morning.",
+      "E. She was excited about the post office closing."
+    ],
+    "correctAnswer": "C",
+    "explanation": "Edith said nothing to her customers but her shaking hands reveal she was deeply affected by the news of the closure and was trying to conceal her feelings."
+  },
+  {
+    "id": 124,
+    "subject": "english",
+    "topic": "comprehension",
+    "type": "multiple-choice",
+    "passageId": "p3",
+    "question": "How many villagers had signed Finn's petition?",
+    "options": [
+      "A. Thirty-one",
+      "B. Forty-five",
+      "C. Fifty",
+      "D. Sixty-three",
+      "E. One hundred"
+    ],
+    "correctAnswer": "D",
+    "explanation": "The passage states the petition was 'signed by sixty-three villagers'."
+  },
+  {
+    "id": 125,
+    "subject": "english",
+    "topic": "comprehension",
+    "type": "multiple-choice",
+    "passageId": "p3",
+    "question": "Why do you think Edith smiled when Finn placed the petition on the counter?",
+    "options": [
+      "A. She was amused that a child had tried to help.",
+      "B. She recognised Finn as a regular customer.",
+      "C. She felt hopeful because the villagers had shown they cared.",
+      "D. She had already decided the post office would stay open.",
+      "E. She was relieved that the council had changed its mind."
+    ],
+    "correctAnswer": "C",
+    "explanation": "Finn's petition showed community support, giving Edith hope after a difficult day. The passage notes it was 'the first time all day' she had smiled, suggesting the petition lifted her spirits."
+  },
+  {
+    "id": 126,
+    "subject": "english",
+    "topic": "comprehension",
+    "type": "free-response",
+    "passageId": "p3",
+    "question": "How does the author show that the post office was old-fashioned? Give two details from the passage.",
+    "correctAnswer": "The glass jars of boiled sweets lining the counter and the faded posters advertising stamps from decades ago both suggest the post office was old-fashioned and had not changed with the times.",
+    "explanation": "Both details — the old-fashioned sweet jars and the decades-old faded posters — paint a picture of a place frozen in time, unchanged for many years."
+  },
+  {
+    "id": 127,
+    "subject": "english",
+    "topic": "comprehension",
+    "type": "free-response",
+    "passageId": "p3",
+    "question": "Edith said nothing to her customers about the letter. What does this tell us about her character?",
+    "correctAnswer": "It shows that Edith was a private person who did not want to worry her customers or show her distress in public.",
+    "explanation": "Despite being deeply upset — shown by her shaking hands — Edith kept the news to herself, suggesting she was dignified, professional and considerate of others."
+  },
+  {
+    "id": 128,
+    "subject": "english",
+    "topic": "comprehension",
+    "type": "free-response",
+    "passageId": "p3",
+    "question": "Find and copy a phrase from the passage that shows Edith was emotionally affected by the news.",
+    "correctAnswer": "her hands shook slightly as she counted out their change",
+    "explanation": "This phrase reveals Edith's inner distress through a physical detail, even though she outwardly said nothing to her customers."
+  },
+  {
+    "id": 129,
+    "subject": "english",
+    "topic": "comprehension",
+    "type": "free-response",
+    "passageId": "p3",
+    "question": "Why do you think Finn chose to deliver the petition in person rather than posting it? Use the passage and your own ideas in your answer.",
+    "correctAnswer": "By delivering it in person, Finn could show Edith directly that the villagers cared. His presence and hopeful expression made the gesture more personal and meaningful than a letter would have been.",
+    "explanation": "The passage describes Finn looking up at Edith 'hopefully', suggesting he wanted to see her reaction and offer her encouragement directly, which would have had far more emotional impact than posting the petition."
+  },
+  {
+    "id": 130,
+    "subject": "english",
+    "topic": "comprehension",
+    "type": "free-response",
+    "passageId": "p3",
+    "question": "How does the final sentence — 'She smiled for the first time all day' — affect the reader? Explain your answer.",
+    "correctAnswer": "The final sentence gives the reader a sense of hope and relief after the sadness of the rest of the passage. It shows that Edith's mood has lifted because of Finn's kind action.",
+    "explanation": "After describing Edith's quiet distress throughout the day, the author ends on a positive note. The phrase 'for the first time all day' emphasises how low Edith had felt, making her smile feel earned and uplifting."
+  },
+  {
+    "id": 131,
+    "subject": "english",
+    "topic": "comprehension",
+    "type": "free-response",
+    "passageId": "p3",
+    "question": "Do you think the post office should be saved? Use ideas from the passage to explain your answer.",
+    "correctAnswer": "Yes, the post office should be saved because it is clearly important to the community. Sixty-three villagers signed the petition, and Edith has dedicated thirty-one years of her life to serving them. It is more than a shop — it is part of the village's identity.",
+    "explanation": "The passage shows strong community attachment through the petition and Edith's long service. A well-structured answer will use these details to build a case, while acknowledging that declining visitor numbers present a real challenge."
+  }
+]}
