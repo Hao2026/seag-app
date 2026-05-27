@@ -12,6 +12,7 @@ let visitedSet = new Set();
 let timerInterval = null;
 let timerSeconds = 0;
 let currentProfile = null;
+let selectedTopic = null;
 
 const STORAGE_KEY = 'seag_profiles';
 const PRACTICE_SIZE = 10;
@@ -27,6 +28,8 @@ fetch('./questions.json')
     document.getElementById('btn-english').disabled = false;
     document.getElementById('btn-maths').disabled = false;
     document.getElementById('btn-exam').disabled = false;
+    document.getElementById('btn-topic-english').disabled = false;
+    document.getElementById('btn-topic-maths').disabled = false;
     document.getElementById('loading-note').textContent = '';
   })
   .catch(() => {
@@ -45,6 +48,7 @@ function showScreen(id) {
 
 function startQuiz(subj) {
   examMode = false;
+  selectedTopic = null;
   answerLog = [];
   examAnswers = [];
   visitedSet = new Set();
@@ -129,6 +133,18 @@ function renderQuestion() {
   }
   document.getElementById('q-counter').textContent = `Question ${idx + 1} of ${total}`;
   document.getElementById('topic-badge').textContent = q.topic || q.subject;
+  const devQid = document.getElementById('dev-qid');
+  devQid.textContent = devMode ? `ID: ${q.id}` : '';
+  devQid.style.display = devMode ? '' : 'none';
+
+  const sessionLabel = document.getElementById('session-label');
+  if (examMode) {
+    sessionLabel.textContent = '';
+  } else {
+    sessionLabel.textContent = selectedTopic
+      ? `Topic: ${humaniseTopic(selectedTopic)}`
+      : 'Topic: Random Mix';
+  }
 
   // Passage
   const passageArea = document.getElementById('passage-area');
@@ -341,6 +357,14 @@ function showResults() {
   else                msg = 'Keep going! Practice makes perfect.';
   document.getElementById('result-msg').textContent = msg;
 
+  const noteEl = document.getElementById('topic-complete-note');
+  if (!examMode && selectedTopic && questions.length < 10) {
+    noteEl.textContent = `You completed all ${questions.length} questions in this topic.`;
+    noteEl.style.display = '';
+  } else {
+    noteEl.style.display = 'none';
+  }
+
   document.getElementById('progress-fill').style.width = '100%';
   buildTopicBreakdown();
   saveCurrentResult();
@@ -368,6 +392,7 @@ function startExam() {
   const engQs  = shuffle(data.questions.filter(q => q.subject === 'english')).slice(0, MAX);
   const mathQs = shuffle(data.questions.filter(q => q.subject === 'maths')).slice(0, MAX);
   examMode = true;
+  selectedTopic = null;
   answerLog = [];
   examAnswers = [];
   visitedSet = new Set();
@@ -443,7 +468,69 @@ function buildTopicBreakdown() {
 }
 
 function humaniseTopic(t) {
+  if (t.startsWith('data-handling-')) {
+    const sub = t.slice('data-handling-'.length);
+    if (sub === 'general') return 'Data Handling — General';
+    return 'Data Handling — ' + sub.split('-').map(w => w.charAt(0).toUpperCase() + w.slice(1)).join(' ');
+  }
   return t.split(/[-_\s]+/).map(w => w.charAt(0).toUpperCase() + w.slice(1)).join(' ');
+}
+
+function getTopicDisplayKey(q) {
+  const t = q.topic || q.subject;
+  if (t === 'data-handling') {
+    const ct = q.chartData && q.chartData.type;
+    return ct ? `data-handling-${ct}` : 'data-handling-general';
+  }
+  return t;
+}
+
+function showTopicSelect(subj) {
+  const pool = data.questions.filter(q => q.subject === subj);
+  const topicCounts = {};
+  pool.forEach(q => {
+    const key = getTopicDisplayKey(q);
+    topicCounts[key] = (topicCounts[key] || 0) + 1;
+  });
+  const topics = Object.entries(topicCounts)
+    .map(([key, count]) => ({ key, label: humaniseTopic(key), count }))
+    .sort((a, b) => a.label.localeCompare(b.label));
+
+  document.getElementById('topic-select-sub').textContent =
+    subj.charAt(0).toUpperCase() + subj.slice(1);
+
+  const grid = document.getElementById('topic-grid');
+  grid.innerHTML = topics.map(({ key, label, count }) =>
+    `<button class="btn-topic" data-subj="${esc(subj)}" data-key="${esc(key)}">` +
+      `<span class="topic-btn-name">${esc(label)}</span>` +
+      `<span class="topic-btn-count">${count}</span>` +
+    `</button>`
+  ).join('');
+  grid.querySelectorAll('.btn-topic').forEach(btn =>
+    btn.addEventListener('click', () => startTopicSession(btn.dataset.subj, btn.dataset.key))
+  );
+
+  showScreen('screen-topic-select');
+}
+
+function startTopicSession(subj, topicKey) {
+  examMode = false;
+  selectedTopic = topicKey;
+  answerLog = [];
+  examAnswers = [];
+  visitedSet = new Set();
+  stopTimer();
+  document.getElementById('exam-bar').style.display = 'none';
+  document.getElementById('exam-nav').style.display = 'none';
+  document.getElementById('progress-wrap').style.display = '';
+  document.getElementById('exam-segs').style.display = 'none';
+  subject = subj;
+  const pool = data.questions.filter(q => q.subject === subj && getTopicDisplayKey(q) === topicKey);
+  questions = shuffle(pool).slice(0, 10);
+  idx = 0;
+  score = 0;
+  showScreen('screen-quiz');
+  renderQuestion();
 }
 
 function buildReviewScreen() {
@@ -572,7 +659,11 @@ function updateExamProgress() {
   }
 }
 
-function tryAgain() { if (examMode) startExam(); else startQuiz(subject); }
+function tryAgain() {
+  if (examMode) startExam();
+  else if (selectedTopic) startTopicSession(subject, selectedTopic);
+  else startQuiz(subject);
+}
 function goHome()   { showScreen('screen-home'); }
 
 // ── Profile system ──────────────────────────────────────────

@@ -44,10 +44,12 @@
         <div class="subject-cell">
           <button id="btn-english" class="btn-subject btn-english" onclick="startQuiz('english')" disabled>English</button>
           <p class="subject-note">10 questions per session</p>
+          <button class="btn-topic-link" id="btn-topic-english" onclick="showTopicSelect('english')" disabled>Practice by Topic &#8594;</button>
         </div>
         <div class="subject-cell">
           <button id="btn-maths" class="btn-subject btn-maths" onclick="startQuiz('maths')" disabled>Maths</button>
           <p class="subject-note">10 questions per session</p>
+          <button class="btn-topic-link" id="btn-topic-maths" onclick="showTopicSelect('maths')" disabled>Practice by Topic &#8594;</button>
         </div>
       </div>
       <div class="mode-divider"><span>or</span></div>
@@ -65,6 +67,16 @@
     </div>
   </div>
 
+  <!-- TOPIC SELECT -->
+  <div id="screen-topic-select" class="screen">
+    <div class="card">
+      <button class="btn-home-quiz" onclick="showScreen('screen-home')">&#8592; Back</button>
+      <h2 class="topic-select-heading">Choose a Topic</h2>
+      <p class="topic-select-sub" id="topic-select-sub"></p>
+      <div class="topic-grid" id="topic-grid"></div>
+    </div>
+  </div>
+
   <!-- QUIZ -->
   <div id="screen-quiz" class="screen">
     <div class="card">
@@ -76,6 +88,7 @@
         <span class="exam-badge">Exam Mode</span>
         <span class="exam-timer" id="exam-timer">60:00</span>
       </div>
+      <div class="session-label" id="session-label"></div>
       <div class="progress-wrap" id="progress-wrap">
         <div class="progress-fill" id="progress-fill"></div>
       </div>
@@ -83,6 +96,7 @@
       <div class="question-meta">
         <span class="q-counter" id="q-counter"></span>
         <span class="topic-badge" id="topic-badge"></span>
+        <span class="dev-qid" id="dev-qid" style="display:none"></span>
       </div>
       <div id="passage-area"></div>
       <div id="chart-area"></div>
@@ -107,6 +121,7 @@
         <div class="score-pct"  id="score-pct"></div>
       </div>
       <div class="result-msg" id="result-msg"></div>
+      <p class="topic-complete-note" id="topic-complete-note" style="display:none"></p>
       <div id="topic-breakdown"></div>
       <button class="btn-primary" onclick="tryAgain()">Try Again</button>
       <button class="btn-outline" onclick="buildReviewScreen()">Review Answers</button>
